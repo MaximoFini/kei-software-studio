@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 14 · **por línea:** conocido: 7, nuevo: 7 · **por rubro:** gimnasio: 4, ecommerce: 2, concesionaria: 2, barberia: 2, pyme: 2, profesional: 1, landing: 1
+**Publicados:** 15 · **por línea:** conocido: 8, nuevo: 7 · **por rubro:** gimnasio: 4, ecommerce: 2, concesionaria: 2, barberia: 2, landing: 2, pyme: 2, profesional: 1
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-11-29 | conocido | landing | 10 · Una web que no explica en 5 segundos qué vendés | [ver](https://www.instagram.com/reel/DgV3aozsdFY/) |
 | 2026-11-27 | nuevo | pyme | 39 · Presupuestos armados a mano y sin seguimiento | [ver](https://www.instagram.com/reel/DgQ2clWtDWq/) |
 | 2026-11-26 | conocido | gimnasio | IA4 · Serie IA4: a quién llamar primero, la IA ordena los socios en riesgo | [ver](https://www.instagram.com/reel/DgOUJ18OI0r/) |
 | 2026-11-25 | nuevo | barberia | 28 · Turnos por chat todo el día, mientras cortás | [ver](https://www.instagram.com/reel/DgLuLWZqp-s/) |
@@ -24,7 +25,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 | 2026-11-15 | nuevo | ecommerce | 22 · Consultas de noche o el fin de semana que nadie responde | [ver](https://www.instagram.com/reel/DfxOLMMT4_G/) |
 | 2026-11-14 | conocido | gimnasio | IA1 · El socio que se va callado: deja de venir y no renueva | [ver](https://www.instagram.com/reel/DfulPzFTn5f/) |
 
-## Temas de temas.md (14 de 51 hechos)
+## Temas de temas.md (15 de 51 hechos)
 
 ### Serie gimnasios con IA · conocido
 
@@ -50,7 +51,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 ### Landings con conversión · conocido
 
 - [x] 9. Mucho tráfico de anuncios y casi ninguna consulta — 2026-11-20, [ver](https://www.instagram.com/reel/Df-s-jxuIBd/)
-- [ ] 10. Una web que no explica en 5 segundos qué vendés
+- [x] 10. Una web que no explica en 5 segundos qué vendés — 2026-11-29, [ver](https://www.instagram.com/reel/DgV3aozsdFY/)
 - [ ] 11. Una web que tarda en cargar desde el celular
 - [ ] 12. Un formulario largo que nadie completa
 - [ ] 13. Botón de contacto escondido o un solo llamado a la acción al final
