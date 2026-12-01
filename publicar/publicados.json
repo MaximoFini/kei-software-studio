@@ -393,5 +393,20 @@
     "fecha": "2026-11-29T22:08:11+00:00",
     "media_id": "18118714223041471",
     "link": "https://www.instagram.com/reel/DgV3aozsdFY/"
+  },
+  {
+    "video": "claude/reel-diario-2026-11-29-pacientes-que-faltan-sin-avisar:reel.mp4",
+    "caption": "Las diez en punto y tu paciente no aparece 🕙\n\nSi dos pacientes por día faltan sin avisar, en un mes son 40 turnos vacíos. A media hora cada uno, 20 horas por mes sin atender a nadie.\n\nEn KEI Software armamos sistemas de turnos a medida para consultorios y profesionales: el paciente confirma con un toque y, si cancela, el horario se libera para otro.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #consultorio #profesionales #psicologia #turnos #agenda #pymes",
+    "tema": "Pacientes que faltan sin avisar y el horario queda vacío",
+    "tema_id": "34",
+    "rubro": "profesional",
+    "linea": "nuevo",
+    "slug": "pacientes-que-faltan-sin-avisar",
+    "titulo": "¿Te pasa esto?",
+    "commit": "53e68306347ed6e3a3491c9d2ca68c75972c3b85",
+    "prueba": "manual",
+    "fecha": "2026-12-01T05:43:27+00:00",
+    "media_id": "18354004858255964",
+    "link": "https://www.instagram.com/reel/DgZQTLbRaqI/"
   }
 ]

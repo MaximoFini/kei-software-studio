@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 15 · **por línea:** conocido: 8, nuevo: 7 · **por rubro:** gimnasio: 4, ecommerce: 2, concesionaria: 2, barberia: 2, landing: 2, pyme: 2, profesional: 1
+**Publicados:** 16 · **por línea:** conocido: 8, nuevo: 8 · **por rubro:** gimnasio: 4, ecommerce: 2, concesionaria: 2, barberia: 2, profesional: 2, landing: 2, pyme: 2
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-12-01 | nuevo | profesional | 34 · Pacientes que faltan sin avisar y el horario queda vacío | [ver](https://www.instagram.com/reel/DgZQTLbRaqI/) |
 | 2026-11-29 | conocido | landing | 10 · Una web que no explica en 5 segundos qué vendés | [ver](https://www.instagram.com/reel/DgV3aozsdFY/) |
 | 2026-11-27 | nuevo | pyme | 39 · Presupuestos armados a mano y sin seguimiento | [ver](https://www.instagram.com/reel/DgQ2clWtDWq/) |
 | 2026-11-26 | conocido | gimnasio | IA4 · Serie IA4: a quién llamar primero, la IA ordena los socios en riesgo | [ver](https://www.instagram.com/reel/DgOUJ18OI0r/) |
@@ -25,7 +26,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 | 2026-11-15 | nuevo | ecommerce | 22 · Consultas de noche o el fin de semana que nadie responde | [ver](https://www.instagram.com/reel/DfxOLMMT4_G/) |
 | 2026-11-14 | conocido | gimnasio | IA1 · El socio que se va callado: deja de venir y no renueva | [ver](https://www.instagram.com/reel/DfulPzFTn5f/) |
 
-## Temas de temas.md (15 de 51 hechos)
+## Temas de temas.md (16 de 51 hechos)
 
 ### Serie gimnasios con IA · conocido
 
@@ -87,7 +88,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 ### Profesionales (consultorios, estudios, estética) · nuevo
 
 - [ ] 33. Turnos por chat y llamadas, con superposiciones
-- [ ] 34. Pacientes que faltan sin avisar
+- [x] 34. Pacientes que faltan sin avisar — 2026-12-01, [ver](https://www.instagram.com/reel/DgZQTLbRaqI/)
 - [x] 35. Recordatorios de turnos mandados a mano — 2026-11-19, [ver](https://www.instagram.com/reel/Df8LF6dh31N/)
 - [ ] 36. Reprogramar y avisar a todos uno por uno
 - [ ] 37. Abonos y cuotas mensuales cobrados a mano
