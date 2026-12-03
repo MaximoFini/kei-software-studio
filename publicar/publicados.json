@@ -423,5 +423,20 @@
     "fecha": "2026-12-02T14:24:50+00:00",
     "media_id": "18123183485075606",
     "link": "https://www.instagram.com/reel/DgcwxXpBB6c/"
+  },
+  {
+    "video": "claude/reel-diario-2026-12-01-ecommerce-carritos-abandonados:reel.mp4",
+    "caption": "Veinte personas llenaron el carrito de tu tienda y no pagaron 🛒\n\nSi son 20 carritos por semana y cada uno era de 40 mil pesos, son 800 mil pesos que quedaron en el camino. Muchos solo se distrajeron: un recordatorio a tiempo los trae de vuelta.\n\nEn KEI Software armamos sistemas que detectan los carritos sin pagar y avisan solos, a medida para tiendas online.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #ecommerce #tiendaonline #emprendedores #carritosabandonados #ventasonline",
+    "tema": "Carritos abandonados que nadie recupera",
+    "tema_id": "25",
+    "rubro": "ecommerce",
+    "linea": "nuevo",
+    "slug": "ecommerce-carritos-abandonados",
+    "titulo": "Tu tienda online",
+    "commit": "be2349a13f989b833fb3001f538934c49166c6bb",
+    "prueba": "manual",
+    "fecha": "2026-12-03T17:12:08+00:00",
+    "media_id": "18081559109766185",
+    "link": "https://www.instagram.com/reel/Dgfotr0ilKN/"
   }
 ]

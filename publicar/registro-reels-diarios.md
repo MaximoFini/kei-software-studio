@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 17 · **por línea:** conocido: 9, nuevo: 8 · **por rubro:** gimnasio: 5, ecommerce: 2, concesionaria: 2, barberia: 2, profesional: 2, landing: 2, pyme: 2
+**Publicados:** 18 · **por línea:** conocido: 9, nuevo: 9 · **por rubro:** gimnasio: 5, ecommerce: 3, concesionaria: 2, barberia: 2, profesional: 2, landing: 2, pyme: 2
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-12-03 | nuevo | ecommerce | 25 · Carritos abandonados que nadie recupera | [ver](https://www.instagram.com/reel/Dgfotr0ilKN/) |
 | 2026-12-02 | conocido | gimnasio | IA5 · Serie IA5: recuperar a un socio cuesta menos que conseguir uno nuevo | [ver](https://www.instagram.com/reel/DgcwxXpBB6c/) |
 | 2026-12-01 | nuevo | profesional | 34 · Pacientes que faltan sin avisar y el horario queda vacío | [ver](https://www.instagram.com/reel/DgZQTLbRaqI/) |
 | 2026-11-29 | conocido | landing | 10 · Una web que no explica en 5 segundos qué vendés | [ver](https://www.instagram.com/reel/DgV3aozsdFY/) |
@@ -27,7 +28,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 | 2026-11-15 | nuevo | ecommerce | 22 · Consultas de noche o el fin de semana que nadie responde | [ver](https://www.instagram.com/reel/DfxOLMMT4_G/) |
 | 2026-11-14 | conocido | gimnasio | IA1 · El socio que se va callado: deja de venir y no renueva | [ver](https://www.instagram.com/reel/DfulPzFTn5f/) |
 
-## Temas de temas.md (17 de 51 hechos)
+## Temas de temas.md (18 de 51 hechos)
 
 ### Serie gimnasios con IA · conocido
 
@@ -74,7 +75,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 - [x] 22. Consultas de noche o el fin de semana que nadie responde — 2026-11-15, [ver](https://www.instagram.com/reel/DfxOLMMT4_G/)
 - [x] 23. Vender algo que ya no había en stock — 2026-11-24, [ver](https://www.instagram.com/reel/DgG2UftJl1A/)
 - [ ] 24. Pedidos anotados en el chat, el cuaderno y la planilla
-- [ ] 25. Carritos abandonados que nadie recupera
+- [x] 25. Carritos abandonados que nadie recupera — 2026-12-03, [ver](https://www.instagram.com/reel/Dgfotr0ilKN/)
 - [ ] 26. Comprobantes de pago perdidos en el chat
 - [ ] 27. Mandar el catálogo en fotos sueltas cada vez
 
