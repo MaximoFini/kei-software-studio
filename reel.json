@@ -1,0 +1,101 @@
+{
+ "slug": "clientes-que-no-vuelven",
+ "tema": "Clientes que no vuelven y nadie los llama",
+ "rubro": "barberia",
+ "linea": "nuevo",
+ "tema_id": "31",
+ "titulo": "¿Te pasa esto?",
+ "caption": "Veinte clientes dejaron de venir y nadie los llamó ✂️\n\nSi veinte clientes venían una vez por mes y cada corte sale 12 mil pesos, son 240 mil pesos por mes que se van sin hacer ruido. Casi ninguno se fue enojado: simplemente se olvidó de volver.\n\nEn KEI Software armamos sistemas a medida para barberías: ves quién hace un mes que no viene y le sale un mensaje para ofrecerle turno.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #barberia #barberos #turnos #clientes #fidelizacion #pymes",
+ "escenas": [
+  {
+   "id": "gancho",
+   "texto": "Veinte clientes de tu barbería dejaron de venir y nadie los llamó.",
+   "visual": {
+    "tipo": "gancho",
+    "icono": "usuario",
+    "efecto": "alerta",
+    "etiqueta": "Barbería"
+   }
+  },
+  {
+   "id": "nico",
+   "texto": "Nico atiende a todos los que llegan. Al que dejó de venir, nadie lo busca.",
+   "visual": {
+    "tipo": "persona",
+    "animo": "estresado",
+    "etiqueta": "Nico, barbería",
+    "items": [
+     {
+      "icono": "usuario",
+      "valor": "20"
+     },
+     {
+      "icono": "calendario"
+     },
+     {
+      "icono": "pregunta"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cuenta",
+   "texto": "Veinte clientes que venían una vez por mes, a doce mil: doscientos cuarenta mil por mes.",
+   "visual": {
+    "tipo": "contador",
+    "hasta": 240,
+    "prefijo": "$",
+    "sufijo": " mil",
+    "icono": "dinero",
+    "etiqueta": "que no entran por mes",
+    "palabra": "doscientos"
+   }
+  },
+  {
+   "id": "olvido",
+   "texto": "Casi ninguno se fue enojado. Simplemente se olvidó de volver.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Ni me acordé de sacar turno",
+    "destacar": [
+     "acordé"
+    ],
+    "etiqueta": "Lo que piensa el cliente"
+   }
+  },
+  {
+   "id": "salida",
+   "texto": "Con un sistema a medida, ves quién hace un mes que no viene y le sale un mensaje solo.",
+   "visual": {
+    "tipo": "solucion",
+    "app": "Clientes",
+    "items": [
+     {
+      "icono": "usuario",
+      "texto": "Sin venir hace 30 días",
+      "valor": "Leo"
+     },
+     {
+      "icono": "campana",
+      "texto": "Mensaje enviado",
+      "valor": "listo"
+     },
+     {
+      "icono": "calendario",
+      "texto": "Turno reservado",
+      "valor": "Sábado"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "texto": "Seguinos para que tu negocio trabaje para vos, y no al revés.",
+   "visual": {
+    "tipo": "cta"
+   }
+  }
+ ],
+ "generado": "2026-12-04T14:52:08+00:00",
+ "video": "reel.mp4"
+}
