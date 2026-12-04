@@ -438,5 +438,20 @@
     "fecha": "2026-12-03T17:12:08+00:00",
     "media_id": "18081559109766185",
     "link": "https://www.instagram.com/reel/Dgfotr0ilKN/"
+  },
+  {
+    "video": "claude/reel-diario-2026-12-02-consultas-sin-centralizar:reel.mp4",
+    "caption": "¿Tu concesionaria recibe consultas por tres lados? 🚗\n\nSi entran 150 consultas por mes y una de cada cinco se pierde en el camino, son 30 consultas sin respuesta. Con tu ritmo de ventas, son dos autos que no vendiste.\n\nEn KEI Software armamos un sistema a medida para concesionarias: todas las consultas en una sola bandeja, cada una con su responsable y su seguimiento.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #concesionaria #autos #ventadeautos #consultas #seguimiento",
+    "tema": "Consultas de portales, redes y chat sin centralizar",
+    "tema_id": "15",
+    "rubro": "concesionaria",
+    "linea": "conocido",
+    "slug": "consultas-sin-centralizar",
+    "titulo": "¿Te pasa esto?",
+    "commit": "15558515df22d5422fb84f2626eaa64751275404",
+    "prueba": "manual",
+    "fecha": "2026-12-04T22:27:48+00:00",
+    "media_id": "18132422785646043",
+    "link": "https://www.instagram.com/reel/DgixosUInzQ/"
   }
 ]

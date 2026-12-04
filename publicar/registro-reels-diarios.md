@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 18 · **por línea:** conocido: 9, nuevo: 9 · **por rubro:** gimnasio: 5, ecommerce: 3, concesionaria: 2, barberia: 2, profesional: 2, landing: 2, pyme: 2
+**Publicados:** 19 · **por línea:** conocido: 10, nuevo: 9 · **por rubro:** gimnasio: 5, ecommerce: 3, concesionaria: 3, barberia: 2, profesional: 2, landing: 2, pyme: 2
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-12-04 | conocido | concesionaria | 15 · Consultas de portales, redes y chat sin centralizar | [ver](https://www.instagram.com/reel/DgixosUInzQ/) |
 | 2026-12-03 | nuevo | ecommerce | 25 · Carritos abandonados que nadie recupera | [ver](https://www.instagram.com/reel/Dgfotr0ilKN/) |
 | 2026-12-02 | conocido | gimnasio | IA5 · Serie IA5: recuperar a un socio cuesta menos que conseguir uno nuevo | [ver](https://www.instagram.com/reel/DgcwxXpBB6c/) |
 | 2026-12-01 | nuevo | profesional | 34 · Pacientes que faltan sin avisar y el horario queda vacío | [ver](https://www.instagram.com/reel/DgZQTLbRaqI/) |
@@ -28,7 +29,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 | 2026-11-15 | nuevo | ecommerce | 22 · Consultas de noche o el fin de semana que nadie responde | [ver](https://www.instagram.com/reel/DfxOLMMT4_G/) |
 | 2026-11-14 | conocido | gimnasio | IA1 · El socio que se va callado: deja de venir y no renueva | [ver](https://www.instagram.com/reel/DfulPzFTn5f/) |
 
-## Temas de temas.md (18 de 51 hechos)
+## Temas de temas.md (19 de 51 hechos)
 
 ### Serie gimnasios con IA · conocido
 
@@ -62,7 +63,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 
 ### Concesionarias · conocido
 
-- [ ] 15. Consultas de portales, redes y chat sin centralizar
+- [x] 15. Consultas de portales, redes y chat sin centralizar — 2026-12-04, [ver](https://www.instagram.com/reel/DgixosUInzQ/)
 - [x] 16. Vendedores que no hacen seguimiento a los interesados — 2026-11-16, [ver](https://www.instagram.com/reel/Df0kMEsJLmw/)
 - [x] 17. Stock desactualizado: se ofrece un auto que ya se vendió — 2026-11-24, [ver](https://www.instagram.com/reel/DgJLQOyONul/)
 - [ ] 18. Usados en consignación o toma controlados en planillas
