@@ -1,0 +1,106 @@
+{
+ "slug": "gimnasio-primeros-30-dias",
+ "tema": "Serie IA6: los primeros 30 días, el socio nuevo que no arma la costumbre es el que más se va",
+ "rubro": "gimnasio",
+ "linea": "conocido",
+ "tema_id": "IA6",
+ "titulo": "Tu gimnasio",
+ "rate": "+8%",
+ "caption": "Tu socio nuevo vino dos veces y nunca más 🏋️\n\nSi entran 30 socios nuevos por mes y 6 no llegan a armar la costumbre, con una cuota de 35 mil son 210 mil pesos menos por mes. El primer mes decide si se quedan.\n\nEn KEI Software armamos sistemas de gestión a medida para gimnasios: la IA acompaña los primeros 30 días de cada socio nuevo, detecta cuando no arma su rutina y le avisa a tiempo.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #gimnasio #gym #fitness #retencion #sociosnuevos #inteligenciaartificial",
+ "escenas": [
+  {
+   "id": "gancho",
+   "texto": "Tu socio nuevo vino dos veces y nunca más.",
+   "visual": {
+    "tipo": "gancho",
+    "icono": "usuario",
+    "efecto": "sacudir",
+    "etiqueta": "Socio nuevo",
+    "palabra": "nunca"
+   }
+  },
+  {
+   "id": "martin",
+   "texto": "Martín suma treinta socios nuevos por mes, pero el primer mes es el que decide si se quedan.",
+   "visual": {
+    "tipo": "persona",
+    "animo": "estresado",
+    "etiqueta": "Martín, gimnasio",
+    "persona": {
+     "peinado": "corto",
+     "remera": "#2A44C9"
+    },
+    "items": [
+     {
+      "icono": "usuario",
+      "valor": "30",
+      "texto": "Altas del mes"
+     },
+     {
+      "icono": "calendario"
+     },
+     {
+      "icono": "planilla"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cuenta",
+   "texto": "Si seis no arman la costumbre, a treinta y cinco mil cada uno, son doscientos diez mil pesos por mes.",
+   "visual": {
+    "tipo": "contador",
+    "hasta": 210,
+    "prefijo": "$",
+    "sufijo": " mil",
+    "icono": "caida",
+    "etiqueta": "por mes",
+    "palabra": "doscientos"
+   }
+  },
+  {
+   "id": "detecta",
+   "texto": "El sistema acompaña sus primeros treinta días y detecta cuando no arma su rutina.",
+   "visual": {
+    "tipo": "asistencia",
+    "etiqueta": "Primer mes de Sol",
+    "patron": [
+     0,
+     2,
+     4
+    ],
+    "semanas": 4,
+    "corte": 2,
+    "alerta": "Socia nueva en riesgo",
+    "palabra": "rutina"
+   }
+  },
+  {
+   "id": "mensaje",
+   "texto": "Le recuerda su clase y la felicita por cada semana cumplida.",
+   "visual": {
+    "tipo": "notificaciones",
+    "etiqueta": "18:00",
+    "items": [
+     {
+      "de": "Tu gimnasio",
+      "texto": "Mañana tu clase de las 19"
+     },
+     {
+      "de": "Tu gimnasio",
+      "texto": "Semana 2 cumplida, bien ahí"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "texto": "Seguinos para que tu negocio trabaje para vos, y no al revés.",
+   "visual": {
+    "tipo": "cta"
+   }
+  }
+ ],
+ "generado": "2026-12-05T14:57:38+00:00",
+ "video": "reel.mp4"
+}
