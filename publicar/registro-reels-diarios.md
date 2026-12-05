@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 19 · **por línea:** conocido: 10, nuevo: 9 · **por rubro:** gimnasio: 5, ecommerce: 3, concesionaria: 3, barberia: 2, profesional: 2, landing: 2, pyme: 2
+**Publicados:** 20 · **por línea:** conocido: 10, nuevo: 10 · **por rubro:** gimnasio: 5, ecommerce: 3, concesionaria: 3, barberia: 3, profesional: 2, landing: 2, pyme: 2
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-12-05 | nuevo | barberia | 31 · Clientes que no vuelven y nadie los llama | [ver](https://www.instagram.com/reel/DglVFtWClzY/) |
 | 2026-12-04 | conocido | concesionaria | 15 · Consultas de portales, redes y chat sin centralizar | [ver](https://www.instagram.com/reel/DgixosUInzQ/) |
 | 2026-12-03 | nuevo | ecommerce | 25 · Carritos abandonados que nadie recupera | [ver](https://www.instagram.com/reel/Dgfotr0ilKN/) |
 | 2026-12-02 | conocido | gimnasio | IA5 · Serie IA5: recuperar a un socio cuesta menos que conseguir uno nuevo | [ver](https://www.instagram.com/reel/DgcwxXpBB6c/) |
@@ -29,7 +30,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 | 2026-11-15 | nuevo | ecommerce | 22 · Consultas de noche o el fin de semana que nadie responde | [ver](https://www.instagram.com/reel/DfxOLMMT4_G/) |
 | 2026-11-14 | conocido | gimnasio | IA1 · El socio que se va callado: deja de venir y no renueva | [ver](https://www.instagram.com/reel/DfulPzFTn5f/) |
 
-## Temas de temas.md (19 de 51 hechos)
+## Temas de temas.md (20 de 51 hechos)
 
 ### Serie gimnasios con IA · conocido
 
@@ -85,7 +86,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 - [x] 28. Turnos por chat todo el día, mientras cortás — 2026-11-25, [ver](https://www.instagram.com/reel/DgLuLWZqp-s/)
 - [x] 29. Clientes que faltan sin avisar y el sillón queda vacío — 2026-11-17, [ver](https://www.instagram.com/reel/Df3C9BjItFn/)
 - [ ] 30. Huecos en la agenda que nadie ocupa
-- [ ] 31. Clientes que no vuelven y nadie los llama
+- [x] 31. Clientes que no vuelven y nadie los llama — 2026-12-05, [ver](https://www.instagram.com/reel/DglVFtWClzY/)
 - [ ] 32. No saber cuánto factura cada barbero
 
 ### Profesionales (consultorios, estudios, estética) · nuevo
