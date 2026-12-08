@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 21 · **por línea:** conocido: 11, nuevo: 10 · **por rubro:** gimnasio: 6, ecommerce: 3, concesionaria: 3, barberia: 3, profesional: 2, landing: 2, pyme: 2
+**Publicados:** 22 · **por línea:** conocido: 11, nuevo: 11 · **por rubro:** gimnasio: 6, ecommerce: 3, concesionaria: 3, barberia: 3, pyme: 3, profesional: 2, landing: 2
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-12-08 | nuevo | pyme | 42 · Todo depende del dueño: si no está, no se resuelve nada | [ver](https://www.instagram.com/reel/DgrH4ONhq2z/) |
 | 2026-12-06 | conocido | gimnasio | IA6 · Serie IA6: los primeros 30 días, el socio nuevo que no arma la costumbre es el que más se va | [ver](https://www.instagram.com/reel/Dgn6eV2z06w/) |
 | 2026-12-05 | nuevo | barberia | 31 · Clientes que no vuelven y nadie los llama | [ver](https://www.instagram.com/reel/DglVFtWClzY/) |
 | 2026-12-04 | conocido | concesionaria | 15 · Consultas de portales, redes y chat sin centralizar | [ver](https://www.instagram.com/reel/DgixosUInzQ/) |
@@ -31,7 +32,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 | 2026-11-15 | nuevo | ecommerce | 22 · Consultas de noche o el fin de semana que nadie responde | [ver](https://www.instagram.com/reel/DfxOLMMT4_G/) |
 | 2026-11-14 | conocido | gimnasio | IA1 · El socio que se va callado: deja de venir y no renueva | [ver](https://www.instagram.com/reel/DfulPzFTn5f/) |
 
-## Temas de temas.md (21 de 51 hechos)
+## Temas de temas.md (22 de 51 hechos)
 
 ### Serie gimnasios con IA · conocido
 
@@ -104,6 +105,6 @@ se regenera con `python scripts/reel_diario.py registro`.
 - [x] 39. Presupuestos armados a mano y sin seguimiento — 2026-11-27, [ver](https://www.instagram.com/reel/DgQ2clWtDWq/)
 - [x] 40. Cobros pendientes que nadie persigue — 2026-11-21, [ver](https://www.instagram.com/reel/DgBIgntCtJe/)
 - [ ] 41. Pasar datos de una planilla a otra
-- [ ] 42. Todo depende del dueño: si no está, no se resuelve nada
+- [x] 42. Todo depende del dueño: si no está, no se resuelve nada — 2026-12-08, [ver](https://www.instagram.com/reel/DgrH4ONhq2z/)
 - [ ] 43. Información del negocio repartida en 5 lugares
 - [ ] 44. Programas genéricos que no se adaptan a tu forma de trabajar

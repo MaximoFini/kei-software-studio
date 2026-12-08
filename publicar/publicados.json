@@ -483,5 +483,20 @@
     "fecha": "2026-12-06T22:21:14+00:00",
     "media_id": "18117811895147439",
     "link": "https://www.instagram.com/reel/Dgn6eV2z06w/"
+  },
+  {
+    "video": "claude/reel-diario-2026-12-06-todo-depende-del-dueno:reel.mp4",
+    "caption": "Estás de vacaciones y el negocio te sigue escribiendo 📱\n\nSi tu equipo te consulta 12 cosas por día y cada una te lleva 5 minutos, es 1 hora diaria. Son 20 horas por mes apagando incendios.\n\nEn KEI Software armamos sistemas a medida para pymes: tu equipo ve precios, stock y pedidos, y resuelve sin esperarte.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #pymes #emprendedores #dueñosdenegocio #gestion #productividad #negocios",
+    "tema": "Todo depende del dueño: si no está, no se resuelve nada",
+    "tema_id": "42",
+    "rubro": "pyme",
+    "linea": "nuevo",
+    "slug": "todo-depende-del-dueno",
+    "titulo": "¿Te pasa esto?",
+    "commit": "add572c6a141db0ba8ff990eb56a80a62224aa97",
+    "prueba": "manual",
+    "fecha": "2026-12-08T04:16:06+00:00",
+    "media_id": "18112079456305689",
+    "link": "https://www.instagram.com/reel/DgrH4ONhq2z/"
   }
 ]
