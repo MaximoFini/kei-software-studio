@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 22 · **por línea:** conocido: 11, nuevo: 11 · **por rubro:** gimnasio: 6, ecommerce: 3, concesionaria: 3, barberia: 3, pyme: 3, profesional: 2, landing: 2
+**Publicados:** 23 · **por línea:** conocido: 12, nuevo: 11 · **por rubro:** gimnasio: 6, ecommerce: 3, concesionaria: 3, barberia: 3, landing: 3, pyme: 3, profesional: 2
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-12-09 | conocido | landing | 14 · No saber de dónde vienen las consultas ni qué anuncio funciona | [ver](https://www.instagram.com/reel/DgtYFruo4yG/) |
 | 2026-12-08 | nuevo | pyme | 42 · Todo depende del dueño: si no está, no se resuelve nada | [ver](https://www.instagram.com/reel/DgrH4ONhq2z/) |
 | 2026-12-06 | conocido | gimnasio | IA6 · Serie IA6: los primeros 30 días, el socio nuevo que no arma la costumbre es el que más se va | [ver](https://www.instagram.com/reel/Dgn6eV2z06w/) |
 | 2026-12-05 | nuevo | barberia | 31 · Clientes que no vuelven y nadie los llama | [ver](https://www.instagram.com/reel/DglVFtWClzY/) |
@@ -32,7 +33,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 | 2026-11-15 | nuevo | ecommerce | 22 · Consultas de noche o el fin de semana que nadie responde | [ver](https://www.instagram.com/reel/DfxOLMMT4_G/) |
 | 2026-11-14 | conocido | gimnasio | IA1 · El socio que se va callado: deja de venir y no renueva | [ver](https://www.instagram.com/reel/DfulPzFTn5f/) |
 
-## Temas de temas.md (22 de 51 hechos)
+## Temas de temas.md (23 de 51 hechos)
 
 ### Serie gimnasios con IA · conocido
 
@@ -62,7 +63,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 - [ ] 11. Una web que tarda en cargar desde el celular
 - [ ] 12. Un formulario largo que nadie completa
 - [ ] 13. Botón de contacto escondido o un solo llamado a la acción al final
-- [ ] 14. No saber de dónde vienen las consultas ni qué anuncio funciona
+- [x] 14. No saber de dónde vienen las consultas ni qué anuncio funciona — 2026-12-09, [ver](https://www.instagram.com/reel/DgtYFruo4yG/)
 
 ### Concesionarias · conocido
 
