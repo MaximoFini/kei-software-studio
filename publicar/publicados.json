@@ -528,5 +528,20 @@
     "fecha": "2026-12-10T06:45:44+00:00",
     "media_id": "17977774302192129",
     "link": "https://www.instagram.com/reel/Dgwilk0ARY6/"
+  },
+  {
+    "video": "claude/reel-diario-2026-12-09-gimnasio-activo-en-la-planilla:reel.mp4",
+    "caption": "Tu planilla dice que está activo. Hace tres semanas que no viene. 🏋️\n\nUn socio que pagó figura al día, aunque ya no entrene. Si pasa con 10 socios que pagan 35 mil, son 350 mil pesos en juego el mes que viene.\n\nEn KEI Software armamos sistemas de gestión a medida para gimnasios, con IA que cruza el pago con la asistencia y te marca a quién llamar primero.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #gimnasio #gym #fitness #retencion #inteligenciaartificial",
+    "tema": "Serie IA7: lo que la planilla no te muestra, figura activo porque pagó pero hace semanas que no viene",
+    "tema_id": "IA7",
+    "rubro": "gimnasio",
+    "linea": "conocido",
+    "slug": "gimnasio-activo-en-la-planilla",
+    "titulo": "Tu gimnasio",
+    "commit": "c91e8f53f2ca011bacb19e58a73a1b05dd5ae6ad",
+    "prueba": "manual",
+    "fecha": "2026-12-11T07:35:22+00:00",
+    "media_id": "18123909809070869",
+    "link": "https://www.instagram.com/reel/DgzNEd5SLtC/"
   }
 ]
