@@ -1,0 +1,112 @@
+{
+ "slug": "que-vendedor-convierte",
+ "tema": "No saber qué vendedor convierte y cuál no",
+ "rubro": "concesionaria",
+ "linea": "conocido",
+ "tema_id": "20",
+ "titulo": "¿Te pasa esto?",
+ "caption": "Tres vendedores, 150 consultas por mes y ni idea de quién vende 🚗\n\nSi a cada vendedor le tocan 50 consultas y uno cierra 7 mientras otro cierra 2, son 5 autos de diferencia por mes. Y si cada uno anota a su manera, nadie lo ve.\n\nEn KEI Software armamos un sistema de ventas a medida para concesionarias: cada consulta queda registrada y ves quién cierra y a quién ayudar.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #concesionaria #autos #ventasdeautos #vendedores #seguimiento #pymes",
+ "escenas": [
+  {
+   "id": "gancho",
+   "texto": "Tres vendedores, 150 consultas por mes, y no sabés quién vende.",
+   "visual": {
+    "tipo": "gancho",
+    "icono": "pregunta",
+    "efecto": "pulso",
+    "etiqueta": "Concesionaria",
+    "palabra": "vende"
+   }
+  },
+  {
+   "id": "gustavo",
+   "texto": "Gustavo tiene una concesionaria y vende doce autos por mes, pero no sabe quién los trae.",
+   "visual": {
+    "tipo": "persona",
+    "animo": "estresado",
+    "etiqueta": "Gustavo, concesionaria",
+    "items": [
+     {
+      "icono": "clientes",
+      "valor": "3"
+     },
+     {
+      "icono": "chat",
+      "valor": "150"
+     },
+     {
+      "icono": "pregunta"
+     }
+    ]
+   }
+  },
+  {
+   "id": "anotan",
+   "texto": "Cada uno anota en el chat, la libreta o la cabeza.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     {
+      "icono": "chat",
+      "texto": "Chat"
+     },
+     {
+      "icono": "papel",
+      "texto": "Libreta"
+     },
+     {
+      "icono": "usuario",
+      "texto": "De memoria"
+     }
+    ],
+    "final": "cruz"
+   }
+  },
+  {
+   "id": "cuenta",
+   "texto": "Cincuenta consultas cada uno. Si uno cierra siete y otro dos, son cinco autos de diferencia.",
+   "visual": {
+    "tipo": "contador",
+    "hasta": 5,
+    "sufijo": " autos",
+    "icono": "caida",
+    "etiqueta": "de diferencia por mes",
+    "palabra": "cinco"
+   }
+  },
+  {
+   "id": "salida",
+   "texto": "Con un sistema a medida, cada consulta queda registrada y ves quién cierra y a quién ayudar.",
+   "visual": {
+    "tipo": "solucion",
+    "app": "Ventas",
+    "items": [
+     {
+      "icono": "usuario",
+      "texto": "Vendedor 1",
+      "valor": "7 ventas"
+     },
+     {
+      "icono": "usuario",
+      "texto": "Vendedor 2",
+      "valor": "2 ventas"
+     },
+     {
+      "icono": "grafico",
+      "texto": "Seguimiento",
+      "valor": "al día"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "texto": "Seguinos para que tu negocio trabaje para vos, y no al revés.",
+   "visual": {
+    "tipo": "cta"
+   }
+  }
+ ],
+ "generado": "2026-12-11T14:52:18+00:00",
+ "video": "reel.mp4"
+}
