@@ -1,0 +1,124 @@
+{
+ "slug": "huecos-en-la-agenda",
+ "tema": "Huecos en la agenda de la barbería que nadie ocupa",
+ "rubro": "barberia",
+ "linea": "nuevo",
+ "tema_id": "30",
+ "titulo": "¿Te pasa esto?",
+ "caption": "Tu agenda tiene huecos que nadie ocupa 💈\n\nSi cada día quedan 4 turnos vacíos y un corte vale 12 mil pesos, son 48 mil por día. En 25 días de trabajo, 1.200.000 pesos que no entraron.\n\nCon una agenda que avisa a tus clientes cuando se libera un horario, el hueco se llena solo.\n\nEn KEI Software armamos agendas y sistemas de turnos a medida para barberías.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #barberia #barbershop #turnos #agenda #emprendedores #pymes",
+ "escenas": [
+  {
+   "id": "gancho",
+   "texto": "Tu barbería deja pasar más de un millón por mes en huecos vacíos.",
+   "visual": {
+    "tipo": "gancho",
+    "icono": "caida",
+    "efecto": "alerta",
+    "etiqueta": "Agenda con huecos",
+    "palabra": "millón"
+   }
+  },
+  {
+   "id": "nico",
+   "texto": "Nico mira la agenda: un hueco a las cuatro, otro a las seis.",
+   "visual": {
+    "tipo": "persona",
+    "animo": "estresado",
+    "etiqueta": "Nico, barbería",
+    "items": [
+     {
+      "icono": "calendario",
+      "valor": "4"
+     },
+     {
+      "icono": "reloj"
+     },
+     {
+      "icono": "clientes"
+     }
+    ]
+   }
+  },
+  {
+   "id": "dia",
+   "texto": "Cuatro huecos por día, a doce mil el corte: cuarenta y ocho mil.",
+   "visual": {
+    "tipo": "contador",
+    "hasta": 48,
+    "prefijo": "$",
+    "sufijo": " mil",
+    "icono": "dinero",
+    "etiqueta": "por día",
+    "palabra": "cuarenta"
+   }
+  },
+  {
+   "id": "mes",
+   "texto": "En veinticinco días, más de un millón doscientos mil pesos.",
+   "visual": {
+    "tipo": "contador",
+    "hasta": 1200,
+    "prefijo": "$",
+    "sufijo": " mil",
+    "icono": "caida",
+    "etiqueta": "por mes",
+    "color": "rojo",
+    "palabra": "millón"
+   }
+  },
+  {
+   "id": "porque",
+   "texto": "Nadie se entera de que se liberó un horario.",
+   "visual": {
+    "tipo": "lista",
+    "marca": "cruz",
+    "items": [
+     {
+      "icono": "calendario",
+      "texto": "Horario libre sin avisar",
+      "palabra": "liberó"
+     },
+     {
+      "icono": "clientes",
+      "texto": "Clientes sin enterarse",
+      "palabra": "nadie"
+     }
+    ]
+   }
+  },
+  {
+   "id": "salida",
+   "texto": "Con una agenda a medida, el aviso les llega solo y se llena.",
+   "visual": {
+    "tipo": "solucion",
+    "app": "Turnos",
+    "items": [
+     {
+      "icono": "calendario",
+      "texto": "Hoy 16:00",
+      "valor": "libre"
+     },
+     {
+      "icono": "campana",
+      "texto": "Aviso a clientes",
+      "valor": "enviado"
+     },
+     {
+      "icono": "check",
+      "texto": "Hoy 16:00",
+      "valor": "ocupado"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "texto": "Seguinos para que tu negocio trabaje para vos, y no al revés.",
+   "visual": {
+    "tipo": "cta"
+   }
+  }
+ ],
+ "generado": "2026-12-12T14:41:24+00:00",
+ "video": "reel.mp4"
+}
