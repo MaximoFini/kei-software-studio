@@ -543,5 +543,20 @@
     "fecha": "2026-12-11T07:35:22+00:00",
     "media_id": "18123909809070869",
     "link": "https://www.instagram.com/reel/DgzNEd5SLtC/"
+  },
+  {
+    "video": "claude/reel-diario-2026-12-10-comprobantes-perdidos-en-el-chat:reel.mp4",
+    "caption": "Dice que ya transfirió y vos buscás el comprobante 🔍\n\nSi cobrás 20 transferencias por día y tardás 2 minutos en encontrar cada comprobante, son 40 minutos diarios. Veinte horas por mes buscando papeles en un chat.\n\nEn KEI Software armamos sistemas a medida para tiendas online: cada pago queda atado a su pedido y se confirma solo.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #ecommerce #tiendaonline #emprendedores #pagos #pedidos #pymes",
+    "tema": "Comprobantes de pago perdidos en el chat",
+    "tema_id": "26",
+    "rubro": "ecommerce",
+    "linea": "nuevo",
+    "slug": "comprobantes-perdidos-en-el-chat",
+    "titulo": "¿Te pasa esto?",
+    "commit": "140b18f875861753d900bc5ee6c720ad87532969",
+    "prueba": "manual",
+    "fecha": "2026-12-12T07:38:57+00:00",
+    "media_id": "17955326856055560",
+    "link": "https://www.instagram.com/reel/Dg1ySTVh3vI/"
   }
 ]

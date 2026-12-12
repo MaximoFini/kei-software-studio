@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 25 · **por línea:** conocido: 13, nuevo: 12 · **por rubro:** gimnasio: 7, ecommerce: 3, concesionaria: 3, barberia: 3, profesional: 3, landing: 3, pyme: 3
+**Publicados:** 26 · **por línea:** conocido: 13, nuevo: 13 · **por rubro:** gimnasio: 7, ecommerce: 4, concesionaria: 3, barberia: 3, profesional: 3, landing: 3, pyme: 3
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-12-12 | nuevo | ecommerce | 26 · Comprobantes de pago perdidos en el chat | [ver](https://www.instagram.com/reel/Dg1ySTVh3vI/) |
 | 2026-12-11 | conocido | gimnasio | IA7 · Serie IA7: lo que la planilla no te muestra, figura activo porque pagó pero hace semanas que no viene | [ver](https://www.instagram.com/reel/DgzNEd5SLtC/) |
 | 2026-12-10 | nuevo | profesional | 36 · Reprogramar y avisar a todos los pacientes uno por uno | [ver](https://www.instagram.com/reel/Dgwilk0ARY6/) |
 | 2026-12-09 | conocido | landing | 14 · No saber de dónde vienen las consultas ni qué anuncio funciona | [ver](https://www.instagram.com/reel/DgtYFruo4yG/) |
@@ -35,7 +36,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 | 2026-11-15 | nuevo | ecommerce | 22 · Consultas de noche o el fin de semana que nadie responde | [ver](https://www.instagram.com/reel/DfxOLMMT4_G/) |
 | 2026-11-14 | conocido | gimnasio | IA1 · El socio que se va callado: deja de venir y no renueva | [ver](https://www.instagram.com/reel/DfulPzFTn5f/) |
 
-## Temas de temas.md (25 de 51 hechos)
+## Temas de temas.md (26 de 51 hechos)
 
 ### Serie gimnasios con IA · conocido
 
@@ -83,7 +84,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 - [x] 23. Vender algo que ya no había en stock — 2026-11-24, [ver](https://www.instagram.com/reel/DgG2UftJl1A/)
 - [ ] 24. Pedidos anotados en el chat, el cuaderno y la planilla
 - [x] 25. Carritos abandonados que nadie recupera — 2026-12-03, [ver](https://www.instagram.com/reel/Dgfotr0ilKN/)
-- [ ] 26. Comprobantes de pago perdidos en el chat
+- [x] 26. Comprobantes de pago perdidos en el chat — 2026-12-12, [ver](https://www.instagram.com/reel/Dg1ySTVh3vI/)
 - [ ] 27. Mandar el catálogo en fotos sueltas cada vez
 
 ### Barberías · nuevo
