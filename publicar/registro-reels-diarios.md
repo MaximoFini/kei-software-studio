@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 26 · **por línea:** conocido: 13, nuevo: 13 · **por rubro:** gimnasio: 7, ecommerce: 4, concesionaria: 3, barberia: 3, profesional: 3, landing: 3, pyme: 3
+**Publicados:** 27 · **por línea:** conocido: 14, nuevo: 13 · **por rubro:** gimnasio: 7, ecommerce: 4, concesionaria: 4, barberia: 3, profesional: 3, landing: 3, pyme: 3
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-12-13 | conocido | concesionaria | 20 · No saber qué vendedor convierte y cuál no | [ver](https://www.instagram.com/reel/Dg4LS-TOLEz/) |
 | 2026-12-12 | nuevo | ecommerce | 26 · Comprobantes de pago perdidos en el chat | [ver](https://www.instagram.com/reel/Dg1ySTVh3vI/) |
 | 2026-12-11 | conocido | gimnasio | IA7 · Serie IA7: lo que la planilla no te muestra, figura activo porque pagó pero hace semanas que no viene | [ver](https://www.instagram.com/reel/DgzNEd5SLtC/) |
 | 2026-12-10 | nuevo | profesional | 36 · Reprogramar y avisar a todos los pacientes uno por uno | [ver](https://www.instagram.com/reel/Dgwilk0ARY6/) |
@@ -36,7 +37,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 | 2026-11-15 | nuevo | ecommerce | 22 · Consultas de noche o el fin de semana que nadie responde | [ver](https://www.instagram.com/reel/DfxOLMMT4_G/) |
 | 2026-11-14 | conocido | gimnasio | IA1 · El socio que se va callado: deja de venir y no renueva | [ver](https://www.instagram.com/reel/DfulPzFTn5f/) |
 
-## Temas de temas.md (26 de 51 hechos)
+## Temas de temas.md (27 de 51 hechos)
 
 ### Serie gimnasios con IA · conocido
 
@@ -75,7 +76,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 - [x] 17. Stock desactualizado: se ofrece un auto que ya se vendió — 2026-11-24, [ver](https://www.instagram.com/reel/DgJLQOyONul/)
 - [ ] 18. Usados en consignación o toma controlados en planillas
 - [ ] 19. Papeles y documentación de cada operación en carpetas
-- [ ] 20. No saber qué vendedor convierte y cuál no
+- [x] 20. No saber qué vendedor convierte y cuál no — 2026-12-13, [ver](https://www.instagram.com/reel/Dg4LS-TOLEz/)
 
 ### E-commerce · nuevo
 

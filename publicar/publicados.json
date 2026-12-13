@@ -558,5 +558,20 @@
     "fecha": "2026-12-12T07:38:57+00:00",
     "media_id": "17955326856055560",
     "link": "https://www.instagram.com/reel/Dg1ySTVh3vI/"
+  },
+  {
+    "video": "claude/reel-diario-2026-12-11-que-vendedor-convierte:reel.mp4",
+    "caption": "Tres vendedores, 150 consultas por mes y ni idea de quién vende 🚗\n\nSi a cada vendedor le tocan 50 consultas y uno cierra 7 mientras otro cierra 2, son 5 autos de diferencia por mes. Y si cada uno anota a su manera, nadie lo ve.\n\nEn KEI Software armamos un sistema de ventas a medida para concesionarias: cada consulta queda registrada y ves quién cierra y a quién ayudar.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #concesionaria #autos #ventasdeautos #vendedores #seguimiento #pymes",
+    "tema": "No saber qué vendedor convierte y cuál no",
+    "tema_id": "20",
+    "rubro": "concesionaria",
+    "linea": "conocido",
+    "slug": "que-vendedor-convierte",
+    "titulo": "¿Te pasa esto?",
+    "commit": "a25e099f4ab44a4d470bb968c010f78289ffba8a",
+    "prueba": "manual",
+    "fecha": "2026-12-13T05:56:08+00:00",
+    "media_id": "17955354219057114",
+    "link": "https://www.instagram.com/reel/Dg4LS-TOLEz/"
   }
 ]
