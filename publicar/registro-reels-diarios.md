@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 28 · **por línea:** conocido: 14, nuevo: 14 · **por rubro:** gimnasio: 7, ecommerce: 4, concesionaria: 4, barberia: 4, profesional: 3, landing: 3, pyme: 3
+**Publicados:** 29 · **por línea:** conocido: 15, nuevo: 14 · **por rubro:** gimnasio: 7, ecommerce: 4, concesionaria: 4, barberia: 4, landing: 4, profesional: 3, pyme: 3
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-12-15 | conocido | landing | 11 · Una web que tarda en cargar desde el celular y se lleva las visitas pagas | [ver](https://www.instagram.com/reel/Dg9-Wv2uUrz/) |
 | 2026-12-14 | nuevo | barberia | 30 · Huecos en la agenda de la barbería que nadie ocupa | [ver](https://www.instagram.com/reel/Dg63k9au6Cn/) |
 | 2026-12-13 | conocido | concesionaria | 20 · No saber qué vendedor convierte y cuál no | [ver](https://www.instagram.com/reel/Dg4LS-TOLEz/) |
 | 2026-12-12 | nuevo | ecommerce | 26 · Comprobantes de pago perdidos en el chat | [ver](https://www.instagram.com/reel/Dg1ySTVh3vI/) |
@@ -38,7 +39,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 | 2026-11-15 | nuevo | ecommerce | 22 · Consultas de noche o el fin de semana que nadie responde | [ver](https://www.instagram.com/reel/DfxOLMMT4_G/) |
 | 2026-11-14 | conocido | gimnasio | IA1 · El socio que se va callado: deja de venir y no renueva | [ver](https://www.instagram.com/reel/DfulPzFTn5f/) |
 
-## Temas de temas.md (28 de 51 hechos)
+## Temas de temas.md (29 de 51 hechos)
 
 ### Serie gimnasios con IA · conocido
 
@@ -65,7 +66,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 
 - [x] 9. Mucho tráfico de anuncios y casi ninguna consulta — 2026-11-20, [ver](https://www.instagram.com/reel/Df-s-jxuIBd/)
 - [x] 10. Una web que no explica en 5 segundos qué vendés — 2026-11-29, [ver](https://www.instagram.com/reel/DgV3aozsdFY/)
-- [ ] 11. Una web que tarda en cargar desde el celular
+- [x] 11. Una web que tarda en cargar desde el celular — 2026-12-15, [ver](https://www.instagram.com/reel/Dg9-Wv2uUrz/)
 - [ ] 12. Un formulario largo que nadie completa
 - [ ] 13. Botón de contacto escondido o un solo llamado a la acción al final
 - [x] 14. No saber de dónde vienen las consultas ni qué anuncio funciona — 2026-12-09, [ver](https://www.instagram.com/reel/DgtYFruo4yG/)
