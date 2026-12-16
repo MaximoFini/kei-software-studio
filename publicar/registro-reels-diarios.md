@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 29 · **por línea:** conocido: 15, nuevo: 14 · **por rubro:** gimnasio: 7, ecommerce: 4, concesionaria: 4, barberia: 4, landing: 4, profesional: 3, pyme: 3
+**Publicados:** 30 · **por línea:** conocido: 15, nuevo: 15 · **por rubro:** gimnasio: 7, ecommerce: 4, concesionaria: 4, barberia: 4, landing: 4, pyme: 4, profesional: 3
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-12-16 | nuevo | pyme | 43 · Información del negocio repartida en 5 lugares | [ver](https://www.instagram.com/reel/DhBsKQmtXyo/) |
 | 2026-12-15 | conocido | landing | 11 · Una web que tarda en cargar desde el celular y se lleva las visitas pagas | [ver](https://www.instagram.com/reel/Dg9-Wv2uUrz/) |
 | 2026-12-14 | nuevo | barberia | 30 · Huecos en la agenda de la barbería que nadie ocupa | [ver](https://www.instagram.com/reel/Dg63k9au6Cn/) |
 | 2026-12-13 | conocido | concesionaria | 20 · No saber qué vendedor convierte y cuál no | [ver](https://www.instagram.com/reel/Dg4LS-TOLEz/) |
@@ -39,7 +40,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 | 2026-11-15 | nuevo | ecommerce | 22 · Consultas de noche o el fin de semana que nadie responde | [ver](https://www.instagram.com/reel/DfxOLMMT4_G/) |
 | 2026-11-14 | conocido | gimnasio | IA1 · El socio que se va callado: deja de venir y no renueva | [ver](https://www.instagram.com/reel/DfulPzFTn5f/) |
 
-## Temas de temas.md (29 de 51 hechos)
+## Temas de temas.md (30 de 51 hechos)
 
 ### Serie gimnasios con IA · conocido
 
@@ -113,5 +114,5 @@ se regenera con `python scripts/reel_diario.py registro`.
 - [x] 40. Cobros pendientes que nadie persigue — 2026-11-21, [ver](https://www.instagram.com/reel/DgBIgntCtJe/)
 - [ ] 41. Pasar datos de una planilla a otra
 - [x] 42. Todo depende del dueño: si no está, no se resuelve nada — 2026-12-08, [ver](https://www.instagram.com/reel/DgrH4ONhq2z/)
-- [ ] 43. Información del negocio repartida en 5 lugares
+- [x] 43. Información del negocio repartida en 5 lugares — 2026-12-16, [ver](https://www.instagram.com/reel/DhBsKQmtXyo/)
 - [ ] 44. Programas genéricos que no se adaptan a tu forma de trabajar
