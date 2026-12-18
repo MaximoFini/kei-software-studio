@@ -1,0 +1,120 @@
+{
+ "slug": "abonos-cobrados-a-mano",
+ "tema": "Abonos y cuotas mensuales cobrados a mano",
+ "rubro": "profesional",
+ "linea": "nuevo",
+ "tema_id": "37",
+ "titulo": "¿Te pasa esto?",
+ "caption": "¿Cobrás abonos todos los meses y perseguís a cada uno? 💸\n\nSi tenés 30 abonos mensuales y cada cobro te lleva 6 minutos entre aviso, comprobante y anotación, son 3 horas por mes solo en cobrar.\n\nEn KEI Software armamos sistemas de abonos a medida para profesionales: el aviso sale solo y ves quién pagó y quién no.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #profesionales #consultorio #pymes #cobros #abonos #emprendedores",
+ "escenas": [
+  {
+   "id": "gancho",
+   "texto": "¿Cobrás abonos mensuales y todos los meses perseguís a cada uno?",
+   "visual": {
+    "tipo": "gancho",
+    "icono": "dinero",
+    "efecto": "alerta",
+    "etiqueta": "Fin de mes"
+   }
+  },
+  {
+   "id": "romina",
+   "texto": "Romina es psicóloga y tiene treinta abonos mensuales. Cada mes escribe a cada uno y anota el pago.",
+   "visual": {
+    "tipo": "persona",
+    "animo": "estresado",
+    "etiqueta": "Romina, psicóloga",
+    "items": [
+     {
+      "icono": "chat",
+      "valor": "30"
+     },
+     {
+      "icono": "planilla"
+     },
+     {
+      "icono": "dinero"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cuenta",
+   "texto": "Seis minutos por paciente, treinta pacientes, todos los meses.",
+   "visual": {
+    "tipo": "contador",
+    "hasta": 180,
+    "sufijo": " min",
+    "icono": "reloj",
+    "etiqueta": "cada mes",
+    "palabra": "Seis"
+   }
+  },
+  {
+   "id": "horas",
+   "texto": "Son tres horas por mes solo en cobrar.",
+   "visual": {
+    "tipo": "contador",
+    "hasta": 3,
+    "sufijo": " h",
+    "icono": "calendario",
+    "etiqueta": "solo en cobrar",
+    "palabra": "tres"
+   }
+  },
+  {
+   "id": "mezcla",
+   "texto": "Y los que pagaron se mezclan con los que deben.",
+   "visual": {
+    "tipo": "lista",
+    "marca": "cruz",
+    "items": [
+     {
+      "icono": "papel",
+      "texto": "Comprobantes sin anotar",
+      "palabra": "pagaron"
+     },
+     {
+      "icono": "alerta",
+      "texto": "Deudas que se pierden",
+      "palabra": "deben"
+     }
+    ]
+   }
+  },
+  {
+   "id": "salida",
+   "texto": "Con un sistema de abonos, el aviso sale solo y ves quién pagó y quién debe.",
+   "visual": {
+    "tipo": "solucion",
+    "app": "Abonos",
+    "items": [
+     {
+      "icono": "check",
+      "texto": "Paula",
+      "valor": "pagó"
+     },
+     {
+      "icono": "campana",
+      "texto": "Aviso",
+      "valor": "enviado"
+     },
+     {
+      "icono": "alerta",
+      "texto": "Diego",
+      "valor": "debe"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "texto": "Seguinos para que tu negocio trabaje para vos, y no al revés.",
+   "visual": {
+    "tipo": "cta"
+   }
+  }
+ ],
+ "generado": "2026-12-18T14:50:17+00:00",
+ "video": "reel.mp4"
+}
