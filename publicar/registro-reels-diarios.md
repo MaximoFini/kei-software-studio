@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 31 · **por línea:** conocido: 16, nuevo: 15 · **por rubro:** gimnasio: 8, ecommerce: 4, concesionaria: 4, barberia: 4, landing: 4, pyme: 4, profesional: 3
+**Publicados:** 32 · **por línea:** conocido: 17, nuevo: 15 · **por rubro:** gimnasio: 9, ecommerce: 4, concesionaria: 4, barberia: 4, landing: 4, pyme: 4, profesional: 3
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-12-18 | conocido | gimnasio | 1 · Cuotas vencidas que nadie persigue: socios que entrenan sin pagar | [ver](https://www.instagram.com/reel/DhGhryMq4tj/) |
 | 2026-12-17 | conocido | gimnasio | 1 · Cuotas vencidas que nadie persigue: socios que entrenan sin pagar | [ver](https://www.instagram.com/reel/DhD859iIbO4/) |
 | 2026-12-16 | nuevo | pyme | 43 · Información del negocio repartida en 5 lugares | [ver](https://www.instagram.com/reel/DhBsKQmtXyo/) |
 | 2026-12-15 | conocido | landing | 11 · Una web que tarda en cargar desde el celular y se lleva las visitas pagas | [ver](https://www.instagram.com/reel/Dg9-Wv2uUrz/) |
@@ -55,7 +56,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 
 ### Gimnasios · conocido
 
-- [x] 1. Cuotas vencidas que nadie persigue: socios que entrenan sin pagar — 2026-12-17, [ver](https://www.instagram.com/reel/DhD859iIbO4/)
+- [x] 1. Cuotas vencidas que nadie persigue: socios que entrenan sin pagar — 2026-12-18, [ver](https://www.instagram.com/reel/DhGhryMq4tj/)
 - [ ] 2. Cobros a mano en efectivo o transferencia, controlados en una planilla
 - [ ] 3. No saber cuántos socios activos hay de verdad
 - [ ] 4. Socios que dejan de venir y nadie lo nota hasta la baja (ver serie IA)
