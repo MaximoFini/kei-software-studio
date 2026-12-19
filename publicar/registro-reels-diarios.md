@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 32 · **por línea:** conocido: 17, nuevo: 15 · **por rubro:** gimnasio: 9, ecommerce: 4, concesionaria: 4, barberia: 4, landing: 4, pyme: 4, profesional: 3
+**Publicados:** 33 · **por línea:** conocido: 17, nuevo: 16 · **por rubro:** gimnasio: 9, ecommerce: 4, concesionaria: 4, barberia: 4, profesional: 4, landing: 4, pyme: 4
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-12-19 | nuevo | profesional | 37 · Abonos y cuotas mensuales cobrados a mano | [ver](https://www.instagram.com/reel/DhJCZLQpXYG/) |
 | 2026-12-18 | conocido | gimnasio | 1 · Cuotas vencidas que nadie persigue: socios que entrenan sin pagar | [ver](https://www.instagram.com/reel/DhGhryMq4tj/) |
 | 2026-12-17 | conocido | gimnasio | 1 · Cuotas vencidas que nadie persigue: socios que entrenan sin pagar | [ver](https://www.instagram.com/reel/DhD859iIbO4/) |
 | 2026-12-16 | nuevo | pyme | 43 · Información del negocio repartida en 5 lugares | [ver](https://www.instagram.com/reel/DhBsKQmtXyo/) |
@@ -42,7 +43,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 | 2026-11-15 | nuevo | ecommerce | 22 · Consultas de noche o el fin de semana que nadie responde | [ver](https://www.instagram.com/reel/DfxOLMMT4_G/) |
 | 2026-11-14 | conocido | gimnasio | IA1 · El socio que se va callado: deja de venir y no renueva | [ver](https://www.instagram.com/reel/DfulPzFTn5f/) |
 
-## Temas de temas.md (31 de 51 hechos)
+## Temas de temas.md (32 de 51 hechos)
 
 ### Serie gimnasios con IA · conocido
 
@@ -107,7 +108,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 - [x] 34. Pacientes que faltan sin avisar — 2026-12-01, [ver](https://www.instagram.com/reel/DgZQTLbRaqI/)
 - [x] 35. Recordatorios de turnos mandados a mano — 2026-11-19, [ver](https://www.instagram.com/reel/Df8LF6dh31N/)
 - [x] 36. Reprogramar y avisar a todos uno por uno — 2026-12-10, [ver](https://www.instagram.com/reel/Dgwilk0ARY6/)
-- [ ] 37. Abonos y cuotas mensuales cobrados a mano
+- [x] 37. Abonos y cuotas mensuales cobrados a mano — 2026-12-19, [ver](https://www.instagram.com/reel/DhJCZLQpXYG/)
 
 ### Pymes en general · nuevo
 
