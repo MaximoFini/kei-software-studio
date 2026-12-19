@@ -1,0 +1,120 @@
+{
+ "slug": "usados-en-consignacion",
+ "tema": "Usados en consignación o toma controlados en planillas",
+ "rubro": "concesionaria",
+ "linea": "conocido",
+ "tema_id": "18",
+ "titulo": "¿Te pasa esto?",
+ "caption": "¿Tenés una concesionaria y controlás los usados en una planilla? 🚗\n\nSi tenés 12 autos en consignación y cada dueño pregunta una vez por semana, con 10 minutos por consulta son 2 horas semanales. Casi 8 horas por mes buscando datos.\n\nEn KEI Software armamos sistemas de stock y consignación a medida para concesionarias.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #concesionaria #autos #usados #consignacion #automotor #ventadeautos",
+ "escenas": [
+  {
+   "id": "gancho",
+   "texto": "¿Tenés una concesionaria y controlás los usados en una planilla?",
+   "visual": {
+    "tipo": "gancho",
+    "icono": "planilla",
+    "efecto": "alerta",
+    "etiqueta": "Usados en consignación"
+   }
+  },
+  {
+   "id": "ramiro",
+   "texto": "Ramiro tiene doce autos en consignación. Cada dueño pregunta cómo va su venta.",
+   "visual": {
+    "tipo": "persona",
+    "animo": "estresado",
+    "etiqueta": "Ramiro, concesionaria",
+    "items": [
+     {
+      "icono": "telefono",
+      "valor": "12"
+     },
+     {
+      "icono": "planilla"
+     },
+     {
+      "icono": "papel"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cuenta",
+   "texto": "Una consulta por semana, diez minutos cada una: dos horas por semana.",
+   "visual": {
+    "tipo": "contador",
+    "hasta": 2,
+    "sufijo": " h",
+    "icono": "reloj",
+    "etiqueta": "por semana",
+    "palabra": "dos"
+   }
+  },
+  {
+   "id": "mes",
+   "texto": "Casi ocho horas por mes, mirando filas en vez de vender.",
+   "visual": {
+    "tipo": "contador",
+    "hasta": 8,
+    "sufijo": " h",
+    "icono": "calendario",
+    "etiqueta": "por mes",
+    "palabra": "ocho"
+   }
+  },
+  {
+   "id": "encima",
+   "texto": "Y encima, precios viejos y dueños sin novedades.",
+   "visual": {
+    "tipo": "lista",
+    "marca": "cruz",
+    "items": [
+     {
+      "icono": "dinero",
+      "texto": "Precios sin actualizar",
+      "palabra": "precios"
+     },
+     {
+      "icono": "usuario",
+      "texto": "Dueños sin novedades",
+      "palabra": "novedades"
+     }
+    ]
+   }
+  },
+  {
+   "id": "salida",
+   "texto": "Con un sistema a medida, cada auto tiene su ficha y el dueño ve su venta.",
+   "visual": {
+    "tipo": "solucion",
+    "app": "Ventas",
+    "items": [
+     {
+      "icono": "camion",
+      "texto": "Auto en consignación",
+      "valor": "ficha"
+     },
+     {
+      "icono": "dinero",
+      "texto": "Precio al día",
+      "valor": "ok"
+     },
+     {
+      "icono": "campana",
+      "texto": "Aviso al dueño",
+      "valor": "enviado"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "texto": "Seguinos para que tu negocio trabaje para vos, y no al revés.",
+   "visual": {
+    "tipo": "cta"
+   }
+  }
+ ],
+ "generado": "2026-12-19T14:40:06+00:00",
+ "video": "reel.mp4"
+}
