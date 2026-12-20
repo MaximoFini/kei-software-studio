@@ -663,5 +663,20 @@
     "fecha": "2026-12-19T19:05:24+00:00",
     "media_id": "18105889598475661",
     "link": "https://www.instagram.com/reel/DhJCZLQpXYG/"
+  },
+  {
+    "video": "claude/reel-diario-2026-12-19-usados-en-consignacion:reel.mp4",
+    "caption": "¿Tenés una concesionaria y controlás los usados en una planilla? 🚗\n\nSi tenés 12 autos en consignación y cada dueño pregunta una vez por semana, con 10 minutos por consulta son 2 horas semanales. Casi 8 horas por mes buscando datos.\n\nEn KEI Software armamos sistemas de stock y consignación a medida para concesionarias.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #concesionaria #autos #usados #consignacion #automotor #ventadeautos",
+    "tema": "Usados en consignación o toma controlados en planillas",
+    "tema_id": "18",
+    "rubro": "concesionaria",
+    "linea": "conocido",
+    "slug": "usados-en-consignacion",
+    "titulo": "¿Te pasa esto?",
+    "commit": "bc78d879fb1ef84fb4b4cb62428844a47474fde1",
+    "prueba": "manual",
+    "fecha": "2026-12-20T19:15:45+00:00",
+    "media_id": "18382635475209508",
+    "link": "https://www.instagram.com/reel/DhLoXRLsvRX/"
   }
 ]

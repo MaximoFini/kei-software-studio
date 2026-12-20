@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 33 · **por línea:** conocido: 17, nuevo: 16 · **por rubro:** gimnasio: 9, ecommerce: 4, concesionaria: 4, barberia: 4, profesional: 4, landing: 4, pyme: 4
+**Publicados:** 34 · **por línea:** conocido: 18, nuevo: 16 · **por rubro:** gimnasio: 9, concesionaria: 5, ecommerce: 4, barberia: 4, profesional: 4, landing: 4, pyme: 4
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-12-20 | conocido | concesionaria | 18 · Usados en consignación o toma controlados en planillas | [ver](https://www.instagram.com/reel/DhLoXRLsvRX/) |
 | 2026-12-19 | nuevo | profesional | 37 · Abonos y cuotas mensuales cobrados a mano | [ver](https://www.instagram.com/reel/DhJCZLQpXYG/) |
 | 2026-12-18 | conocido | gimnasio | 1 · Cuotas vencidas que nadie persigue: socios que entrenan sin pagar | [ver](https://www.instagram.com/reel/DhGhryMq4tj/) |
 | 2026-12-17 | conocido | gimnasio | 1 · Cuotas vencidas que nadie persigue: socios que entrenan sin pagar | [ver](https://www.instagram.com/reel/DhD859iIbO4/) |
@@ -43,7 +44,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 | 2026-11-15 | nuevo | ecommerce | 22 · Consultas de noche o el fin de semana que nadie responde | [ver](https://www.instagram.com/reel/DfxOLMMT4_G/) |
 | 2026-11-14 | conocido | gimnasio | IA1 · El socio que se va callado: deja de venir y no renueva | [ver](https://www.instagram.com/reel/DfulPzFTn5f/) |
 
-## Temas de temas.md (32 de 51 hechos)
+## Temas de temas.md (33 de 51 hechos)
 
 ### Serie gimnasios con IA · conocido
 
@@ -80,7 +81,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 - [x] 15. Consultas de portales, redes y chat sin centralizar — 2026-12-04, [ver](https://www.instagram.com/reel/DgixosUInzQ/)
 - [x] 16. Vendedores que no hacen seguimiento a los interesados — 2026-11-16, [ver](https://www.instagram.com/reel/Df0kMEsJLmw/)
 - [x] 17. Stock desactualizado: se ofrece un auto que ya se vendió — 2026-11-24, [ver](https://www.instagram.com/reel/DgJLQOyONul/)
-- [ ] 18. Usados en consignación o toma controlados en planillas
+- [x] 18. Usados en consignación o toma controlados en planillas — 2026-12-20, [ver](https://www.instagram.com/reel/DhLoXRLsvRX/)
 - [ ] 19. Papeles y documentación de cada operación en carpetas
 - [x] 20. No saber qué vendedor convierte y cuál no — 2026-12-13, [ver](https://www.instagram.com/reel/Dg4LS-TOLEz/)
 
