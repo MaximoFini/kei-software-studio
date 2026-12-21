@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 34 · **por línea:** conocido: 18, nuevo: 16 · **por rubro:** gimnasio: 9, concesionaria: 5, ecommerce: 4, barberia: 4, profesional: 4, landing: 4, pyme: 4
+**Publicados:** 35 · **por línea:** conocido: 18, nuevo: 17 · **por rubro:** gimnasio: 9, ecommerce: 5, concesionaria: 5, barberia: 4, profesional: 4, landing: 4, pyme: 4
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-12-21 | nuevo | ecommerce | 21 · Contestar los mismos precios y preguntas por chat todo el día | [ver](https://www.instagram.com/reel/DhOjg3wSpsz/) |
 | 2026-12-20 | conocido | concesionaria | 18 · Usados en consignación o toma controlados en planillas | [ver](https://www.instagram.com/reel/DhLoXRLsvRX/) |
 | 2026-12-19 | nuevo | profesional | 37 · Abonos y cuotas mensuales cobrados a mano | [ver](https://www.instagram.com/reel/DhJCZLQpXYG/) |
 | 2026-12-18 | conocido | gimnasio | 1 · Cuotas vencidas que nadie persigue: socios que entrenan sin pagar | [ver](https://www.instagram.com/reel/DhGhryMq4tj/) |
@@ -44,7 +45,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 | 2026-11-15 | nuevo | ecommerce | 22 · Consultas de noche o el fin de semana que nadie responde | [ver](https://www.instagram.com/reel/DfxOLMMT4_G/) |
 | 2026-11-14 | conocido | gimnasio | IA1 · El socio que se va callado: deja de venir y no renueva | [ver](https://www.instagram.com/reel/DfulPzFTn5f/) |
 
-## Temas de temas.md (33 de 51 hechos)
+## Temas de temas.md (34 de 51 hechos)
 
 ### Serie gimnasios con IA · conocido
 
@@ -87,7 +88,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 
 ### E-commerce · nuevo
 
-- [ ] 21. Contestar los mismos precios y preguntas por chat todo el día
+- [x] 21. Contestar los mismos precios y preguntas por chat todo el día — 2026-12-21, [ver](https://www.instagram.com/reel/DhOjg3wSpsz/)
 - [x] 22. Consultas de noche o el fin de semana que nadie responde — 2026-11-15, [ver](https://www.instagram.com/reel/DfxOLMMT4_G/)
 - [x] 23. Vender algo que ya no había en stock — 2026-11-24, [ver](https://www.instagram.com/reel/DgG2UftJl1A/)
 - [ ] 24. Pedidos anotados en el chat, el cuaderno y la planilla
