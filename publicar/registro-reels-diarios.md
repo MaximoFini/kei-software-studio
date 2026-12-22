@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 35 · **por línea:** conocido: 18, nuevo: 17 · **por rubro:** gimnasio: 9, ecommerce: 5, concesionaria: 5, barberia: 4, profesional: 4, landing: 4, pyme: 4
+**Publicados:** 36 · **por línea:** conocido: 19, nuevo: 17 · **por rubro:** gimnasio: 10, ecommerce: 5, concesionaria: 5, barberia: 4, profesional: 4, landing: 4, pyme: 4
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-12-22 | conocido | gimnasio | 6 · Clases con cupo reservadas por chat, con sobreturnos | [ver](https://www.instagram.com/reel/DhQ8mYSsBsG/) |
 | 2026-12-21 | nuevo | ecommerce | 21 · Contestar los mismos precios y preguntas por chat todo el día | [ver](https://www.instagram.com/reel/DhOjg3wSpsz/) |
 | 2026-12-20 | conocido | concesionaria | 18 · Usados en consignación o toma controlados en planillas | [ver](https://www.instagram.com/reel/DhLoXRLsvRX/) |
 | 2026-12-19 | nuevo | profesional | 37 · Abonos y cuotas mensuales cobrados a mano | [ver](https://www.instagram.com/reel/DhJCZLQpXYG/) |
@@ -45,7 +46,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 | 2026-11-15 | nuevo | ecommerce | 22 · Consultas de noche o el fin de semana que nadie responde | [ver](https://www.instagram.com/reel/DfxOLMMT4_G/) |
 | 2026-11-14 | conocido | gimnasio | IA1 · El socio que se va callado: deja de venir y no renueva | [ver](https://www.instagram.com/reel/DfulPzFTn5f/) |
 
-## Temas de temas.md (34 de 51 hechos)
+## Temas de temas.md (35 de 51 hechos)
 
 ### Serie gimnasios con IA · conocido
 
@@ -64,7 +65,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 - [ ] 3. No saber cuántos socios activos hay de verdad
 - [ ] 4. Socios que dejan de venir y nadie lo nota hasta la baja (ver serie IA)
 - [ ] 5. Control de acceso en papel o con la memoria del recepcionista
-- [ ] 6. Clases con cupo reservadas por chat, con sobreturnos
+- [x] 6. Clases con cupo reservadas por chat, con sobreturnos — 2026-12-22, [ver](https://www.instagram.com/reel/DhQ8mYSsBsG/)
 - [ ] 7. Rutinas en papel o mandadas por chat a cada socio
 - [ ] 8. Recordatorios de vencimiento enviados uno por uno
 

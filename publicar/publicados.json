@@ -693,5 +693,20 @@
     "fecha": "2026-12-21T22:31:02+00:00",
     "media_id": "18121795847599811",
     "link": "https://www.instagram.com/reel/DhOjg3wSpsz/"
+  },
+  {
+    "video": "claude/reel-diario-2026-12-21-clases-con-cupo-por-chat:reel.mp4",
+    "caption": "La clase de las siete tiene cupo para 20 y ya hay 26 anotados 😬\n\nSi te llegan 30 reservas por día y cada una te lleva 2 minutos de chat, es 1 hora diaria. Y los sobreturnos terminan en socios sin lugar y con bronca.\n\nEn KEI Software armamos sistemas de reservas de clases a medida para gimnasios: el socio elige su clase, el cupo se cierra solo y hay lista de espera.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #gimnasio #gimnasios #fitness #clases #reservas #cupos",
+    "tema": "Clases con cupo reservadas por chat, con sobreturnos",
+    "tema_id": "6",
+    "rubro": "gimnasio",
+    "linea": "conocido",
+    "slug": "clases-con-cupo-por-chat",
+    "titulo": "¿Te pasa esto?",
+    "commit": "c7e0301d59fe9ee989b7969fe91129db78303b98",
+    "prueba": "manual",
+    "fecha": "2026-12-22T20:48:40+00:00",
+    "media_id": "18112054640214246",
+    "link": "https://www.instagram.com/reel/DhQ8mYSsBsG/"
   }
 ]
