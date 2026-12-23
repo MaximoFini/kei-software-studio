@@ -708,5 +708,20 @@
     "fecha": "2026-12-22T20:48:40+00:00",
     "media_id": "18112054640214246",
     "link": "https://www.instagram.com/reel/DhQ8mYSsBsG/"
+  },
+  {
+    "video": "claude/reel-diario-2026-12-22-cuanto-factura-cada-barbero:reel.mp4",
+    "caption": "Tu barbería factura 300 mil por día. ¿Sabés cuánto trae cada barbero? ✂️\n\nSi hacés 25 cortes por día a 12 mil cada uno, son 300 mil por día. Pero si todo se anota en un cuaderno, a fin de mes nadie sabe cuánto hizo cada uno.\n\nEn KEI Software armamos sistemas a medida para barberías: cada corte queda registrado y ves lo de cada barbero cuando quieras.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #barberia #barberos #emprendedores #pymes #gestion #cuaderno",
+    "tema": "No saber cuánto factura cada barbero",
+    "tema_id": "32",
+    "rubro": "barberia",
+    "linea": "nuevo",
+    "slug": "cuanto-factura-cada-barbero",
+    "titulo": "¿Te pasa esto?",
+    "commit": "006089a22a1d8e1caf1d75123ceadedee22a11d3",
+    "prueba": "manual",
+    "fecha": "2026-12-23T20:35:21+00:00",
+    "media_id": "18104050088428492",
+    "link": "https://www.instagram.com/reel/DhTf3VvgWYw/"
   }
 ]
