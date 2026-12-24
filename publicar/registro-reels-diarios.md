@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 37 · **por línea:** conocido: 19, nuevo: 18 · **por rubro:** gimnasio: 10, ecommerce: 5, concesionaria: 5, barberia: 5, profesional: 4, landing: 4, pyme: 4
+**Publicados:** 38 · **por línea:** conocido: 20, nuevo: 18 · **por rubro:** gimnasio: 10, ecommerce: 5, concesionaria: 5, barberia: 5, landing: 5, profesional: 4, pyme: 4
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-12-24 | conocido | landing | 12 · Un formulario largo que nadie completa | [ver](https://www.instagram.com/reel/DhWEmsMzdLC/) |
 | 2026-12-23 | nuevo | barberia | 32 · No saber cuánto factura cada barbero | [ver](https://www.instagram.com/reel/DhTf3VvgWYw/) |
 | 2026-12-22 | conocido | gimnasio | 6 · Clases con cupo reservadas por chat, con sobreturnos | [ver](https://www.instagram.com/reel/DhQ8mYSsBsG/) |
 | 2026-12-21 | nuevo | ecommerce | 21 · Contestar los mismos precios y preguntas por chat todo el día | [ver](https://www.instagram.com/reel/DhOjg3wSpsz/) |
@@ -47,7 +48,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 | 2026-11-15 | nuevo | ecommerce | 22 · Consultas de noche o el fin de semana que nadie responde | [ver](https://www.instagram.com/reel/DfxOLMMT4_G/) |
 | 2026-11-14 | conocido | gimnasio | IA1 · El socio que se va callado: deja de venir y no renueva | [ver](https://www.instagram.com/reel/DfulPzFTn5f/) |
 
-## Temas de temas.md (36 de 51 hechos)
+## Temas de temas.md (37 de 51 hechos)
 
 ### Serie gimnasios con IA · conocido
 
@@ -75,7 +76,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 - [x] 9. Mucho tráfico de anuncios y casi ninguna consulta — 2026-11-20, [ver](https://www.instagram.com/reel/Df-s-jxuIBd/)
 - [x] 10. Una web que no explica en 5 segundos qué vendés — 2026-11-29, [ver](https://www.instagram.com/reel/DgV3aozsdFY/)
 - [x] 11. Una web que tarda en cargar desde el celular — 2026-12-15, [ver](https://www.instagram.com/reel/Dg9-Wv2uUrz/)
-- [ ] 12. Un formulario largo que nadie completa
+- [x] 12. Un formulario largo que nadie completa — 2026-12-24, [ver](https://www.instagram.com/reel/DhWEmsMzdLC/)
 - [ ] 13. Botón de contacto escondido o un solo llamado a la acción al final
 - [x] 14. No saber de dónde vienen las consultas ni qué anuncio funciona — 2026-12-09, [ver](https://www.instagram.com/reel/DgtYFruo4yG/)
 
