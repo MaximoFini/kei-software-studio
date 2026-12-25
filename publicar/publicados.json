@@ -738,5 +738,20 @@
     "fecha": "2026-12-24T20:34:55+00:00",
     "media_id": "18089523896709867",
     "link": "https://www.instagram.com/reel/DhWEmsMzdLC/"
+  },
+  {
+    "video": "claude/reel-diario-2026-12-24-stock-sin-ir-a-contar:reel.mp4",
+    "caption": "Sábado a la mañana, contando cajas en el depósito 📦\n\nSi contar el stock te lleva 3 horas y lo hacés 4 veces por mes, son 12 horas mensuales. Y aun así pedís de más o te falta lo que más se vende.\n\nEn KEI Software armamos sistemas de stock a medida para pymes: cada venta y cada ingreso se descuentan solos, y ves lo que hay al instante.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #pymes #emprendedores #stock #inventario #comercio #gestion",
+    "tema": "No saber cuánto stock hay sin ir a contar",
+    "tema_id": "38",
+    "rubro": "pyme",
+    "linea": "nuevo",
+    "slug": "stock-sin-ir-a-contar",
+    "titulo": "¿Te pasa esto?",
+    "commit": "c3624c32004d681b2950888cd431555950318c89",
+    "prueba": "manual",
+    "fecha": "2026-12-25T20:30:35+00:00",
+    "media_id": "18100133135682360",
+    "link": "https://www.instagram.com/reel/DhYo6X6B_8c/"
   }
 ]
