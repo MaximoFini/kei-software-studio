@@ -753,5 +753,20 @@
     "fecha": "2026-12-25T20:30:35+00:00",
     "media_id": "18100133135682360",
     "link": "https://www.instagram.com/reel/DhYo6X6B_8c/"
+  },
+  {
+    "video": "claude/reel-diario-2026-12-25-papeles-de-cada-operacion:reel.mp4",
+    "caption": "Vendiste el auto y los papeles están en tres carpetas 📁\n\nSi vendés 12 autos por mes y cada carpeta se busca unas 5 veces, 10 minutos cada vez, son 10 horas por mes buscando papeles. Y cuando falta uno, la entrega se frena.\n\nEn KEI Software armamos un sistema de operaciones a medida para concesionarias: cada venta con su ficha, todos los documentos juntos y un aviso de lo que falta.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #concesionaria #autos #ventadeautos #documentacion #gestion #pymes",
+    "tema": "Papeles y documentación de cada operación en carpetas",
+    "tema_id": "19",
+    "rubro": "concesionaria",
+    "linea": "conocido",
+    "slug": "papeles-de-cada-operacion",
+    "titulo": "¿Te pasa esto?",
+    "commit": "6058341100384a6715ecf4a1863c5a072e7a483d",
+    "prueba": "manual",
+    "fecha": "2026-12-26T19:24:03+00:00",
+    "media_id": "17934466896182324",
+    "link": "https://www.instagram.com/reel/DhbGF4eI_Yl/"
   }
 ]
