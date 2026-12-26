@@ -1,0 +1,123 @@
+{
+ "slug": "pedidos-en-tres-lugares",
+ "tema": "Pedidos anotados en el chat, el cuaderno y la planilla",
+ "rubro": "ecommerce",
+ "linea": "nuevo",
+ "tema_id": "24",
+ "titulo": "¿Te pasa esto?",
+ "caption": "¿Vendés online y anotás los pedidos en tres lugares distintos? 📦\n\nSi hacés 20 pedidos por día y juntar los datos de cada uno te lleva 3 minutos, es 1 hora diaria. Son 30 horas por mes buscando en vez de vender.\n\nEn KEI Software armamos sistemas de pedidos a medida para tiendas online: todo en una sola pantalla, ordenado por estado.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #ecommerce #tiendaonline #emprendedores #pedidos #ventasonline #pymes",
+ "escenas": [
+  {
+   "id": "gancho",
+   "texto": "¿Vendés online y anotás los pedidos en tres lugares distintos?",
+   "visual": {
+    "tipo": "gancho",
+    "icono": "carrito",
+    "efecto": "sacudir",
+    "etiqueta": "Pedidos por todos lados",
+    "palabra": "pedidos"
+   }
+  },
+  {
+   "id": "lucia",
+   "texto": "Lucía vende ropa online. Anota cada pedido en el chat, en un cuaderno o en la planilla.",
+   "visual": {
+    "tipo": "caos",
+    "items": [
+     {
+      "icono": "chat",
+      "texto": "Pedido en el chat"
+     },
+     {
+      "icono": "papel",
+      "texto": "Pedido en el cuaderno"
+     },
+     {
+      "icono": "planilla",
+      "texto": "Pedido en la planilla"
+     }
+    ],
+    "final": "cruz"
+   }
+  },
+  {
+   "id": "cuenta",
+   "texto": "Veinte pedidos por día, tres minutos cada uno: una hora diaria.",
+   "visual": {
+    "tipo": "contador",
+    "hasta": 60,
+    "sufijo": " min",
+    "icono": "reloj",
+    "etiqueta": "por día",
+    "palabra": "hora"
+   }
+  },
+  {
+   "id": "mes",
+   "texto": "Treinta horas por mes buscando datos, en vez de vender.",
+   "visual": {
+    "tipo": "contador",
+    "hasta": 30,
+    "sufijo": " h",
+    "icono": "calendario",
+    "etiqueta": "por mes",
+    "palabra": "Treinta",
+    "color": "rojo"
+   }
+  },
+  {
+   "id": "encima",
+   "texto": "Y algún pedido se pierde: no se despacha y el cliente reclama.",
+   "visual": {
+    "tipo": "lista",
+    "marca": "cruz",
+    "items": [
+     {
+      "icono": "caja",
+      "texto": "Pedido sin despachar",
+      "palabra": "despacha"
+     },
+     {
+      "icono": "alerta",
+      "texto": "Cliente que reclama",
+      "palabra": "reclama"
+     }
+    ]
+   }
+  },
+  {
+   "id": "salida",
+   "texto": "Con un sistema a medida, todos los pedidos quedan en una sola pantalla.",
+   "visual": {
+    "tipo": "solucion",
+    "app": "Pedidos",
+    "items": [
+     {
+      "icono": "caja",
+      "texto": "Pedido 1042",
+      "valor": "Armando"
+     },
+     {
+      "icono": "camion",
+      "texto": "Pedido 1043",
+      "valor": "Enviado"
+     },
+     {
+      "icono": "dinero",
+      "texto": "Pedido 1044",
+      "valor": "Pagado"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "texto": "Seguinos para que tu negocio trabaje para vos, y no al revés.",
+   "visual": {
+    "tipo": "cta"
+   }
+  }
+ ],
+ "generado": "2026-12-26T14:42:12+00:00",
+ "video": "reel.mp4"
+}
