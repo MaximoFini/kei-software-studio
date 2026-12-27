@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 40 · **por línea:** conocido: 21, nuevo: 19 · **por rubro:** gimnasio: 10, concesionaria: 6, ecommerce: 5, barberia: 5, landing: 5, pyme: 5, profesional: 4
+**Publicados:** 41 · **por línea:** conocido: 21, nuevo: 20 · **por rubro:** gimnasio: 10, ecommerce: 6, concesionaria: 6, barberia: 5, landing: 5, pyme: 5, profesional: 4
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-12-27 | nuevo | ecommerce | 24 · Pedidos anotados en el chat, el cuaderno y la planilla | [ver](https://www.instagram.com/reel/DhdskgLCxLY/) |
 | 2026-12-26 | conocido | concesionaria | 19 · Papeles y documentación de cada operación en carpetas | [ver](https://www.instagram.com/reel/DhbGF4eI_Yl/) |
 | 2026-12-25 | nuevo | pyme | 38 · No saber cuánto stock hay sin ir a contar | [ver](https://www.instagram.com/reel/DhYo6X6B_8c/) |
 | 2026-12-24 | conocido | landing | 12 · Un formulario largo que nadie completa | [ver](https://www.instagram.com/reel/DhWEmsMzdLC/) |
@@ -50,7 +51,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 | 2026-11-15 | nuevo | ecommerce | 22 · Consultas de noche o el fin de semana que nadie responde | [ver](https://www.instagram.com/reel/DfxOLMMT4_G/) |
 | 2026-11-14 | conocido | gimnasio | IA1 · El socio que se va callado: deja de venir y no renueva | [ver](https://www.instagram.com/reel/DfulPzFTn5f/) |
 
-## Temas de temas.md (39 de 51 hechos)
+## Temas de temas.md (40 de 51 hechos)
 
 ### Serie gimnasios con IA · conocido
 
@@ -96,7 +97,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 - [x] 21. Contestar los mismos precios y preguntas por chat todo el día — 2026-12-21, [ver](https://www.instagram.com/reel/DhOjg3wSpsz/)
 - [x] 22. Consultas de noche o el fin de semana que nadie responde — 2026-11-15, [ver](https://www.instagram.com/reel/DfxOLMMT4_G/)
 - [x] 23. Vender algo que ya no había en stock — 2026-11-24, [ver](https://www.instagram.com/reel/DgG2UftJl1A/)
-- [ ] 24. Pedidos anotados en el chat, el cuaderno y la planilla
+- [x] 24. Pedidos anotados en el chat, el cuaderno y la planilla — 2026-12-27, [ver](https://www.instagram.com/reel/DhdskgLCxLY/)
 - [x] 25. Carritos abandonados que nadie recupera — 2026-12-03, [ver](https://www.instagram.com/reel/Dgfotr0ilKN/)
 - [x] 26. Comprobantes de pago perdidos en el chat — 2026-12-12, [ver](https://www.instagram.com/reel/Dg1ySTVh3vI/)
 - [ ] 27. Mandar el catálogo en fotos sueltas cada vez
