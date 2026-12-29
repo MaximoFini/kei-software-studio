@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 42 · **por línea:** conocido: 22, nuevo: 20 · **por rubro:** gimnasio: 11, ecommerce: 6, concesionaria: 6, barberia: 5, landing: 5, pyme: 5, profesional: 4
+**Publicados:** 43 · **por línea:** conocido: 22, nuevo: 21 · **por rubro:** gimnasio: 11, ecommerce: 6, concesionaria: 6, pyme: 6, barberia: 5, landing: 5, profesional: 4
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-12-29 | nuevo | pyme | 41 · Pasar datos de una planilla a otra | [ver](https://www.instagram.com/reel/DhjFKdOzCf-/) |
 | 2026-12-29 | conocido | gimnasio | 8 · Recordatorios de vencimiento de cuota enviados uno por uno | [ver](https://www.instagram.com/reel/DhgwZnjBdV_/) |
 | 2026-12-27 | nuevo | ecommerce | 24 · Pedidos anotados en el chat, el cuaderno y la planilla | [ver](https://www.instagram.com/reel/DhdskgLCxLY/) |
 | 2026-12-26 | conocido | concesionaria | 19 · Papeles y documentación de cada operación en carpetas | [ver](https://www.instagram.com/reel/DhbGF4eI_Yl/) |
@@ -52,7 +53,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 | 2026-11-15 | nuevo | ecommerce | 22 · Consultas de noche o el fin de semana que nadie responde | [ver](https://www.instagram.com/reel/DfxOLMMT4_G/) |
 | 2026-11-14 | conocido | gimnasio | IA1 · El socio que se va callado: deja de venir y no renueva | [ver](https://www.instagram.com/reel/DfulPzFTn5f/) |
 
-## Temas de temas.md (41 de 51 hechos)
+## Temas de temas.md (42 de 51 hechos)
 
 ### Serie gimnasios con IA · conocido
 
@@ -124,7 +125,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 - [x] 38. No saber cuánto stock hay sin ir a contar — 2026-12-25, [ver](https://www.instagram.com/reel/DhYo6X6B_8c/)
 - [x] 39. Presupuestos armados a mano y sin seguimiento — 2026-11-27, [ver](https://www.instagram.com/reel/DgQ2clWtDWq/)
 - [x] 40. Cobros pendientes que nadie persigue — 2026-11-21, [ver](https://www.instagram.com/reel/DgBIgntCtJe/)
-- [ ] 41. Pasar datos de una planilla a otra
+- [x] 41. Pasar datos de una planilla a otra — 2026-12-29, [ver](https://www.instagram.com/reel/DhjFKdOzCf-/)
 - [x] 42. Todo depende del dueño: si no está, no se resuelve nada — 2026-12-08, [ver](https://www.instagram.com/reel/DgrH4ONhq2z/)
 - [x] 43. Información del negocio repartida en 5 lugares — 2026-12-16, [ver](https://www.instagram.com/reel/DhBsKQmtXyo/)
 - [ ] 44. Programas genéricos que no se adaptan a tu forma de trabajar

@@ -798,5 +798,20 @@
     "fecha": "2026-12-29T00:09:56+00:00",
     "media_id": "18135720953489752",
     "link": "https://www.instagram.com/reel/DhgwZnjBdV_/"
+  },
+  {
+    "video": "claude/reel-diario-2026-12-28-pasar-datos-entre-planillas:reel.mp4",
+    "caption": "¿Copiás los mismos datos en tres planillas? 📋\n\nSi cargás 30 ventas por día y cada una te lleva 4 minutos de copiar y pegar, son 2 horas diarias. Unas 44 horas por mes.\n\nEn KEI Software armamos un sistema a medida para pymes: cargás el dato una sola vez y se completa en todos lados.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #pymes #emprendedores #planillas #automatizacion #gestion #negocios",
+    "tema": "Pasar datos de una planilla a otra",
+    "tema_id": "41",
+    "rubro": "pyme",
+    "linea": "nuevo",
+    "slug": "pasar-datos-entre-planillas",
+    "titulo": "¿Te pasa esto?",
+    "commit": "90c3db90a4b16c669b249454d7955d68f3f1f346",
+    "prueba": "manual",
+    "fecha": "2026-12-29T21:49:54+00:00",
+    "media_id": "18027123905959297",
+    "link": "https://www.instagram.com/reel/DhjFKdOzCf-/"
   }
 ]
