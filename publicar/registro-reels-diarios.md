@@ -3,12 +3,13 @@
 Se actualiza solo cada vez que se publica un reel diario (`scripts/publish_reel.py`). No editar a mano:
 se regenera con `python scripts/reel_diario.py registro`.
 
-**Publicados:** 43 · **por línea:** conocido: 22, nuevo: 21 · **por rubro:** gimnasio: 11, ecommerce: 6, concesionaria: 6, pyme: 6, barberia: 5, landing: 5, profesional: 4
+**Publicados:** 44 · **por línea:** conocido: 23, nuevo: 21 · **por rubro:** gimnasio: 11, ecommerce: 6, concesionaria: 6, landing: 6, pyme: 6, barberia: 5, profesional: 4
 
 ## Publicados
 
 | fecha | línea | rubro | tema | reel |
 |---|---|---|---|---|
+| 2026-12-30 | conocido | landing | 13 · Botón de contacto escondido o un solo llamado a la acción al final | [ver](https://www.instagram.com/reel/Dhll_jXNUgM/) |
 | 2026-12-29 | nuevo | pyme | 41 · Pasar datos de una planilla a otra | [ver](https://www.instagram.com/reel/DhjFKdOzCf-/) |
 | 2026-12-29 | conocido | gimnasio | 8 · Recordatorios de vencimiento de cuota enviados uno por uno | [ver](https://www.instagram.com/reel/DhgwZnjBdV_/) |
 | 2026-12-27 | nuevo | ecommerce | 24 · Pedidos anotados en el chat, el cuaderno y la planilla | [ver](https://www.instagram.com/reel/DhdskgLCxLY/) |
@@ -53,7 +54,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 | 2026-11-15 | nuevo | ecommerce | 22 · Consultas de noche o el fin de semana que nadie responde | [ver](https://www.instagram.com/reel/DfxOLMMT4_G/) |
 | 2026-11-14 | conocido | gimnasio | IA1 · El socio que se va callado: deja de venir y no renueva | [ver](https://www.instagram.com/reel/DfulPzFTn5f/) |
 
-## Temas de temas.md (42 de 51 hechos)
+## Temas de temas.md (43 de 51 hechos)
 
 ### Serie gimnasios con IA · conocido
 
@@ -82,7 +83,7 @@ se regenera con `python scripts/reel_diario.py registro`.
 - [x] 10. Una web que no explica en 5 segundos qué vendés — 2026-11-29, [ver](https://www.instagram.com/reel/DgV3aozsdFY/)
 - [x] 11. Una web que tarda en cargar desde el celular — 2026-12-15, [ver](https://www.instagram.com/reel/Dg9-Wv2uUrz/)
 - [x] 12. Un formulario largo que nadie completa — 2026-12-24, [ver](https://www.instagram.com/reel/DhWEmsMzdLC/)
-- [ ] 13. Botón de contacto escondido o un solo llamado a la acción al final
+- [x] 13. Botón de contacto escondido o un solo llamado a la acción al final — 2026-12-30, [ver](https://www.instagram.com/reel/Dhll_jXNUgM/)
 - [x] 14. No saber de dónde vienen las consultas ni qué anuncio funciona — 2026-12-09, [ver](https://www.instagram.com/reel/DgtYFruo4yG/)
 
 ### Concesionarias · conocido
