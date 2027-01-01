@@ -1,0 +1,132 @@
+{
+ "slug": "catalogo-en-fotos-sueltas",
+ "tema": "Mandar el catálogo en fotos sueltas cada vez",
+ "rubro": "ecommerce",
+ "linea": "nuevo",
+ "tema_id": "27",
+ "titulo": "¿Te pasa esto?",
+ "caption": "¿Otra vez mandando las mismas fotos del catálogo? 📸\n\nSi recibís 20 consultas por día y cada una te lleva 6 minutos de buscar fotos, precios y talles, son 2 horas diarias. 60 horas por mes.\n\nEn KEI Software armamos catálogos online a medida para tiendas: un solo link, con precios y stock siempre al día.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #ecommerce #tiendaonline #emprendedores #catalogo #ventasonline #pymes",
+ "escenas": [
+  {
+   "id": "gancho",
+   "texto": "Otra vez mandando las mismas fotos del catálogo, una por una.",
+   "visual": {
+    "tipo": "notificaciones",
+    "etiqueta": "21:40",
+    "items": [
+     {
+      "de": "Camila",
+      "texto": "Tenés fotos de las camperas?"
+     },
+     {
+      "de": "Julián",
+      "texto": "Mandame el catálogo y precios"
+     },
+     {
+      "de": "Romina",
+      "texto": "Qué talles quedan?"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lucia",
+   "texto": "Lucía tiene una tienda de ropa. Cada consulta le pide buscar fotos, precios y talles.",
+   "visual": {
+    "tipo": "persona",
+    "animo": "estresado",
+    "etiqueta": "Lucía, tienda de ropa",
+    "items": [
+     {
+      "icono": "chat",
+      "valor": "20"
+     },
+     {
+      "icono": "carrito"
+     },
+     {
+      "icono": "papel"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cuenta",
+   "texto": "Veinte consultas por día, seis minutos cada una.",
+   "visual": {
+    "tipo": "contador",
+    "hasta": 120,
+    "sufijo": " min",
+    "icono": "reloj",
+    "etiqueta": "por día",
+    "palabra": "seis"
+   }
+  },
+  {
+   "id": "mes",
+   "texto": "Son dos horas diarias. Sesenta horas por mes.",
+   "visual": {
+    "tipo": "contador",
+    "hasta": 60,
+    "sufijo": " h",
+    "icono": "calendario",
+    "etiqueta": "por mes",
+    "palabra": "Sesenta"
+   }
+  },
+  {
+   "id": "encima",
+   "texto": "Y el cliente recibe fotos desordenadas, con precios viejos.",
+   "visual": {
+    "tipo": "lista",
+    "marca": "cruz",
+    "items": [
+     {
+      "icono": "papel",
+      "texto": "Fotos desordenadas",
+      "palabra": "desordenadas"
+     },
+     {
+      "icono": "dinero",
+      "texto": "Precios viejos",
+      "palabra": "viejos"
+     }
+    ]
+   }
+  },
+  {
+   "id": "salida",
+   "texto": "Con un catálogo propio, mandás un solo link y los precios siempre están al día.",
+   "visual": {
+    "tipo": "solucion",
+    "app": "Catálogo",
+    "items": [
+     {
+      "icono": "carrito",
+      "texto": "Campera negra",
+      "valor": "Talle M"
+     },
+     {
+      "icono": "carrito",
+      "texto": "Jean clásico",
+      "valor": "Talle 42"
+     },
+     {
+      "icono": "web",
+      "texto": "Un solo link",
+      "valor": "listo"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "texto": "Seguinos para que tu negocio trabaje para vos, y no al revés.",
+   "visual": {
+    "tipo": "cta"
+   }
+  }
+ ],
+ "generado": "2027-01-01T14:41:18+00:00",
+ "video": "reel.mp4"
+}
