@@ -1,0 +1,117 @@
+{
+ "slug": "concesionaria-test-drive-en-cuaderno",
+ "tema": "Test drive agendados en un cuaderno: el cliente llega y el auto no está",
+ "rubro": "concesionaria",
+ "linea": "conocido",
+ "tema_id": "",
+ "titulo": "Tu concesionaria",
+ "caption": "El cliente llegó al test drive y el auto no estaba 🚗\n\nCuando los test drive se anotan en un cuaderno, otro vendedor saca el auto y el turno se pisa. Cuatro por mes son cuatro clientes que no vuelven, y si uno de cada tres terminaba en venta, perdés más de una venta por mes.\n\nEn KEI Software armamos una agenda de test drive a medida para concesionarias: reserva el auto, avisa al vendedor y le recuerda al cliente.\n¿Te pasa algo parecido? Escribinos por DM y lo vemos juntos 📩\n\n👉 Seguinos para que tu negocio trabaje para vos.\n\n#keisoftware #softwareamedida #concesionaria #autos #testdrive #ventasdeautos #agenda",
+ "escenas": [
+  {
+   "id": "gancho",
+   "texto": "El cliente llegó al test drive y el auto no estaba.",
+   "visual": {
+    "tipo": "gancho",
+    "icono": "alerta",
+    "efecto": "sacudir",
+    "etiqueta": "Test drive arruinado",
+    "palabra": "auto"
+   }
+  },
+  {
+   "id": "dolor",
+   "texto": "Martín lo anotó en el cuaderno, pero otro vendedor sacó el auto a la calle.",
+   "visual": {
+    "tipo": "persona",
+    "animo": "estresado",
+    "etiqueta": "Martín, concesionaria",
+    "items": [
+     {
+      "icono": "papel",
+      "texto": "Cuaderno"
+     },
+     {
+      "icono": "calendario",
+      "texto": "Turno pisado"
+     },
+     {
+      "icono": "usuario",
+      "valor": "1",
+      "texto": "Cliente enojado"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cuenta",
+   "texto": "Si pasa cuatro veces por mes, son cuatro clientes que no vuelven.",
+   "visual": {
+    "tipo": "contador",
+    "hasta": 4,
+    "icono": "clientes",
+    "etiqueta": "clientes perdidos por mes",
+    "color": "rojo",
+    "palabra": "cuatro"
+   }
+  },
+  {
+   "id": "venta",
+   "texto": "Si uno de cada tres terminaba en venta, perdés más de una venta por mes.",
+   "visual": {
+    "tipo": "lista",
+    "marca": "cruz",
+    "etiqueta": "Lo que se pierde",
+    "items": [
+     {
+      "icono": "usuario",
+      "texto": "Cliente que no vuelve"
+     },
+     {
+      "icono": "dinero",
+      "texto": "Venta perdida",
+      "palabra": "venta"
+     }
+    ]
+   }
+  },
+  {
+   "id": "salida",
+   "texto": "Con una agenda compartida, cada test drive reserva el auto, avisa al vendedor y le recuerda la cita al cliente.",
+   "visual": {
+    "tipo": "solucion",
+    "app": "Ventas",
+    "items": [
+     {
+      "icono": "calendario",
+      "texto": "Martes 11:00",
+      "valor": "Reservado"
+     },
+     {
+      "icono": "camion",
+      "texto": "Auto asignado",
+      "valor": "Libre"
+     },
+     {
+      "icono": "campana",
+      "texto": "Vendedor",
+      "valor": "avisado"
+     },
+     {
+      "icono": "mail",
+      "texto": "Cliente",
+      "valor": "recordado"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "texto": "Seguinos para que tu negocio trabaje para vos, y no al revés.",
+   "visual": {
+    "tipo": "cta"
+   }
+  }
+ ],
+ "generado": "2027-01-02T14:44:12+00:00",
+ "video": "reel.mp4"
+}
